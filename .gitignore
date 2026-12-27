@@ -1,0 +1,9 @@
+data/raw_pdfs/
+data/html/
+data/text/
+data/index.sqlite
+data/emb.npy
+data/emb.count
+data/emb_ids.npy
+__pycache__/
+*.pyc
