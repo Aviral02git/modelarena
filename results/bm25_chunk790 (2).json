@@ -1,0 +1,5051 @@
+{
+ "config": "bm25_chunk790",
+ "params": {
+  "type": "bm25",
+  "query_mode": "or",
+  "keep_stopwords": false,
+  "expand": false,
+  "topk": 10
+ },
+ "overall": {
+  "n": 120,
+  "recall@5": 0.5083,
+  "recall@10": 0.6083,
+  "doc_recall@5": 0.675,
+  "mrr@10": 0.4062,
+  "p50_ms": 32.16,
+  "p95_ms": 58.3,
+  "zero_result_rate": 0.0
+ },
+ "splits": {
+  "lexical": {
+   "n": 60,
+   "recall@5": 0.8333,
+   "recall@10": 0.9167,
+   "doc_recall@5": 0.9,
+   "mrr@10": 0.6795,
+   "p50_ms": 32.16,
+   "p95_ms": 58.3,
+   "zero_result_rate": 0.0
+  },
+  "paraphrase": {
+   "n": 60,
+   "recall@5": 0.1833,
+   "recall@10": 0.3,
+   "doc_recall@5": 0.45,
+   "mrr@10": 0.1329,
+   "p50_ms": 32.16,
+   "p95_ms": 58.3,
+   "zero_result_rate": 0.0
+  }
+ },
+ "misses": [
+  {
+   "id": "q009",
+   "split": "lexical",
+   "question": "What priority sector target is prescribed for small and marginal farmers?",
+   "doc_id": "11959",
+   "rank": 10
+  },
+  {
+   "id": "q010",
+   "split": "lexical",
+   "question": "Over what period does borrowing or lending count as term money?",
+   "doc_id": "12061",
+   "rank": null
+  },
+  {
+   "id": "q025",
+   "split": "lexical",
+   "question": "How old may an Aadhaar XML file or secure QR code be at the time of offline verification?",
+   "doc_id": "12927",
+   "rank": 10
+  },
+  {
+   "id": "q026",
+   "split": "lexical",
+   "question": "Above what loan amount are self help group members' credit information reported?",
+   "doc_id": "12929",
+   "rank": null
+  },
+  {
+   "id": "q038",
+   "split": "lexical",
+   "question": "What share of risk weighted assets must a mortgage guarantee company hold as Tier 1 capital?",
+   "doc_id": "12935",
+   "rank": null
+  },
+  {
+   "id": "q043",
+   "split": "lexical",
+   "question": "What minimum share of net assets must a housing finance company hold as housing finance for individuals?",
+   "doc_id": "12939",
+   "rank": 9
+  },
+  {
+   "id": "q046",
+   "split": "lexical",
+   "question": "At what transaction amount do the specified checks apply to a walk-in customer?",
+   "doc_id": "12943",
+   "rank": 6
+  },
+  {
+   "id": "q057",
+   "split": "lexical",
+   "question": "How many days' time must an urban co-operative bank give a person to respond to a show cause notice before declaring them a fraud?",
+   "doc_id": "13614",
+   "rank": null
+  },
+  {
+   "id": "q058",
+   "split": "lexical",
+   "question": "Within how many days of classifying an incident as fraud must an urban co-operative bank furnish the fraud monitoring return?",
+   "doc_id": "13614",
+   "rank": null
+  },
+  {
+   "id": "q060",
+   "split": "lexical",
+   "question": "What is the holding threshold in paid-up share capital for a person to be a major shareholder of a small finance bank?",
+   "doc_id": "13121",
+   "rank": 9
+  },
+  {
+   "id": "p001",
+   "split": "paraphrase",
+   "question": "What is the capital floor for a firm that wants to deal in government securities as its main business?",
+   "doc_id": "10476",
+   "rank": null
+  },
+  {
+   "id": "p002",
+   "split": "paraphrase",
+   "question": "What portion of a dealer applicant's overall business must already come from trading government securities?",
+   "doc_id": "10476",
+   "rank": 7
+  },
+  {
+   "id": "p003",
+   "split": "paraphrase",
+   "question": "For how long must banks keep the paperwork they collect from customers on foreign exchange deals?",
+   "doc_id": "10485",
+   "rank": null
+  },
+  {
+   "id": "p004",
+   "split": "paraphrase",
+   "question": "When a farmer's crop damage falls between a third and a half, how long at most may the loan repayment be stretched, including the initial pause?",
+   "doc_id": "11037",
+   "rank": 6
+  },
+  {
+   "id": "p005",
+   "split": "paraphrase",
+   "question": "If a farmer loses half the crop or more, what is the longest extension of the repayment schedule allowed?",
+   "doc_id": "11037",
+   "rank": 9
+  },
+  {
+   "id": "p007",
+   "split": "paraphrase",
+   "question": "Up to what ticket size must lenders avoid asking small manufacturing units for security?",
+   "doc_id": "11060",
+   "rank": null
+  },
+  {
+   "id": "p009",
+   "split": "paraphrase",
+   "question": "How much of a bank's lending must go to small and marginal farmers?",
+   "doc_id": "11959",
+   "rank": null
+  },
+  {
+   "id": "p011",
+   "split": "paraphrase",
+   "question": "On a single day, how much can a small finance bank borrow or lend in the overnight and short-notice interbank market, relative to its capital?",
+   "doc_id": "12061",
+   "rank": null
+  },
+  {
+   "id": "p012",
+   "split": "paraphrase",
+   "question": "How much capital must a non-bank company show when it applies for a licence to run a payment system?",
+   "doc_id": "12156",
+   "rank": null
+  },
+  {
+   "id": "p013",
+   "split": "paraphrase",
+   "question": "By what point after getting that licence must the company reach fifteen crore in capital?",
+   "doc_id": "12156",
+   "rank": null
+  },
+  {
+   "id": "p015",
+   "split": "paraphrase",
+   "question": "How much warning must the administrator of a financial benchmark give before changing how it is calculated?",
+   "doc_id": "12581",
+   "rank": null
+  },
+  {
+   "id": "p017",
+   "split": "paraphrase",
+   "question": "How much of a commercial paper or bond issue can retail individuals subscribe to?",
+   "doc_id": "12592",
+   "rank": null
+  },
+  {
+   "id": "p018",
+   "split": "paraphrase",
+   "question": "What is the lowest credit rating at which a company may issue commercial paper or bonds?",
+   "doc_id": "12592",
+   "rank": null
+  },
+  {
+   "id": "p020",
+   "split": "paraphrase",
+   "question": "Within the farm lending target, what share is set aside for farmers who are not companies?",
+   "doc_id": "12799",
+   "rank": null
+  },
+  {
+   "id": "p021",
+   "split": "paraphrase",
+   "question": "How much notice must a firm give the central bank before it starts a new payments aggregation business?",
+   "doc_id": "12896",
+   "rank": null
+  },
+  {
+   "id": "p022",
+   "split": "paraphrase",
+   "question": "By the end of its third year, what capital must a payments aggregator reach?",
+   "doc_id": "12896",
+   "rank": null
+  },
+  {
+   "id": "p023",
+   "split": "paraphrase",
+   "question": "What is the most a credit bureau may charge a lender for joining it?",
+   "doc_id": "12926",
+   "rank": null
+  },
+  {
+   "id": "p025",
+   "split": "paraphrase",
+   "question": "How recent must a scanned identity document be for offline verification?",
+   "doc_id": "12927",
+   "rank": null
+  },
+  {
+   "id": "p026",
+   "split": "paraphrase",
+   "question": "Above what loan size does borrowing by members of a self-help group get reported to credit bureaus?",
+   "doc_id": "12929",
+   "rank": 10
+  },
+  {
+   "id": "p027",
+   "split": "paraphrase",
+   "question": "How long does a bad-loan buyer get to draft a plan for recovering what it has bought?",
+   "doc_id": "12930",
+   "rank": null
+  },
+  {
+   "id": "p028",
+   "split": "paraphrase",
+   "question": "How much capital must a company hold before it may start buying bad loans?",
+   "doc_id": "12930",
+   "rank": null
+  },
+  {
+   "id": "p030",
+   "split": "paraphrase",
+   "question": "How many investors may a firm sell such bonds to in one year when each ticket is under a crore?",
+   "doc_id": "12931",
+   "rank": null
+  },
+  {
+   "id": "p031",
+   "split": "paraphrase",
+   "question": "How much of a holding company's equity must the founding family own?",
+   "doc_id": "12932",
+   "rank": null
+  },
+  {
+   "id": "p032",
+   "split": "paraphrase",
+   "question": "How many of a holding company's board members must be free of any link to the founders?",
+   "doc_id": "12932",
+   "rank": null
+  },
+  {
+   "id": "p033",
+   "split": "paraphrase",
+   "question": "How much of a microfinance lender's balance sheet must be microfinance loans?",
+   "doc_id": "12933",
+   "rank": null
+  },
+  {
+   "id": "p034",
+   "split": "paraphrase",
+   "question": "What capital buffer must a microfinance lender keep against its risk weighted loans?",
+   "doc_id": "12933",
+   "rank": null
+  },
+  {
+   "id": "p035",
+   "split": "paraphrase",
+   "question": "How much capital does a peer to peer lending platform need to register?",
+   "doc_id": "12934",
+   "rank": 7
+  },
+  {
+   "id": "p036",
+   "split": "paraphrase",
+   "question": "What is the most one person may lend across all peer to peer platforms put together?",
+   "doc_id": "12934",
+   "rank": null
+  },
+  {
+   "id": "p037",
+   "split": "paraphrase",
+   "question": "How much capital must a company hold to start guaranteeing home loans?",
+   "doc_id": "12935",
+   "rank": null
+  },
+  {
+   "id": "p038",
+   "split": "paraphrase",
+   "question": "What core capital ratio must a mortgage guarantee company keep?",
+   "doc_id": "12935",
+   "rank": null
+  },
+  {
+   "id": "p039",
+   "split": "paraphrase",
+   "question": "How long does the central bank's provisional clearance stay valid?",
+   "doc_id": "12936",
+   "rank": null
+  },
+  {
+   "id": "p040",
+   "split": "paraphrase",
+   "question": "How often must an outside certified auditor review a firm's computer systems?",
+   "doc_id": "12936",
+   "rank": null
+  },
+  {
+   "id": "p042",
+   "split": "paraphrase",
+   "question": "What is the smallest add-on a bank must apply when measuring the risk of a long dated interest rate contract?",
+   "doc_id": "12938",
+   "rank": 9
+  },
+  {
+   "id": "p043",
+   "split": "paraphrase",
+   "question": "How much of a home financier's assets must be home loans to individuals?",
+   "doc_id": "12939",
+   "rank": null
+  },
+  {
+   "id": "p044",
+   "split": "paraphrase",
+   "question": "What share of an undisbursed home loan counts as an exposure for a home financier?",
+   "doc_id": "12939",
+   "rank": null
+  },
+  {
+   "id": "p045",
+   "split": "paraphrase",
+   "question": "How quickly must a lender respond when a borrower asks to move the loan to another lender?",
+   "doc_id": "12942",
+   "rank": null
+  },
+  {
+   "id": "p046",
+   "split": "paraphrase",
+   "question": "At what amount does a walk-in customer's transaction require extra checks?",
+   "doc_id": "12943",
+   "rank": 6
+  },
+  {
+   "id": "p047",
+   "split": "paraphrase",
+   "question": "What capital ratio must a standalone government securities dealer hold in every quarter before paying a dividend?",
+   "doc_id": "12944",
+   "rank": null
+  },
+  {
+   "id": "p048",
+   "split": "paraphrase",
+   "question": "How long may a lender wait before it must book a rise in credit risk on an overdue loan?",
+   "doc_id": "12945",
+   "rank": null
+  },
+  {
+   "id": "p049",
+   "split": "paraphrase",
+   "question": "Which set of rules applies to a smaller non-bank lender resolving bad loans?",
+   "doc_id": "12947",
+   "rank": null
+  },
+  {
+   "id": "p050",
+   "split": "paraphrase",
+   "question": "After how long does unpaid interest turn a loan bad?",
+   "doc_id": "12948",
+   "rank": null
+  },
+  {
+   "id": "p051",
+   "split": "paraphrase",
+   "question": "At what yearly rate is a seized asset's value written down?",
+   "doc_id": "12948",
+   "rank": null
+  },
+  {
+   "id": "p052",
+   "split": "paraphrase",
+   "question": "How small must a lender be to escape the liquidity rules?",
+   "doc_id": "12949",
+   "rank": null
+  },
+  {
+   "id": "p054",
+   "split": "paraphrase",
+   "question": "What share of a securitised pool of home loans must the seller keep?",
+   "doc_id": "12951",
+   "rank": null
+  },
+  {
+   "id": "p055",
+   "split": "paraphrase",
+   "question": "How long can a new credit card sit unused before the issuer must ask the customer to confirm they want it?",
+   "doc_id": "13155",
+   "rank": null
+  },
+  {
+   "id": "p057",
+   "split": "paraphrase",
+   "question": "How much time must a co-operative bank give a person before branding them a fraud?",
+   "doc_id": "13614",
+   "rank": null
+  },
+  {
+   "id": "p058",
+   "split": "paraphrase",
+   "question": "How soon after spotting a fraud must a co-operative bank report it to the central bank?",
+   "doc_id": "13614",
+   "rank": null
+  },
+  {
+   "id": "p059",
+   "split": "paraphrase",
+   "question": "Above what balance may a bank pay different rates to different savings account holders?",
+   "doc_id": "13125",
+   "rank": null
+  },
+  {
+   "id": "p060",
+   "split": "paraphrase",
+   "question": "At what stake in the share capital does a person count as a major shareholder of a small finance bank?",
+   "doc_id": "13121",
+   "rank": null
+  }
+ ],
+ "per_question": [
+  {
+   "id": "q001",
+   "split": "lexical",
+   "question": "What minimum net owned funds does an applicant need to undertake core activities as a primary dealer?",
+   "doc_id": "10476",
+   "answer": "Rs.150 crore",
+   "gold_chunks": [
+    5,
+    6,
+    85
+   ],
+   "retrieved": [
+    10,
+    6,
+    2343,
+    9,
+    5,
+    2342,
+    1963,
+    213,
+    4738,
+    14447
+   ],
+   "retrieved_docs": [
+    "10476",
+    "10476",
+    "12938",
+    "10476",
+    "10476",
+    "12938",
+    "12934",
+    "10485",
+    "12965",
+    "13071"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q002",
+   "split": "lexical",
+   "question": "For primary dealer authorisation, what share of an applicant's total turnover must come from G-Sec business in the preceding year?",
+   "doc_id": "10476",
+   "answer": "15 per cent of its total turnover",
+   "gold_chunks": [
+    6,
+    7
+   ],
+   "retrieved": [
+    6,
+    7,
+    32,
+    36,
+    4,
+    511,
+    21646,
+    171,
+    8,
+    67
+   ],
+   "retrieved_docs": [
+    "10476",
+    "10476",
+    "10476",
+    "10476",
+    "10476",
+    "12061",
+    "13135",
+    "10485",
+    "10476",
+    "10476"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q003",
+   "split": "lexical",
+   "question": "How long must authorised dealers keep documents obtained from users for foreign exchange transactions?",
+   "doc_id": "10485",
+   "answer": "not less than two years",
+   "gold_chunks": [
+    189
+   ],
+   "retrieved": [
+    182,
+    189,
+    181,
+    172,
+    186,
+    188,
+    248,
+    204,
+    192,
+    175
+   ],
+   "retrieved_docs": [
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485",
+    "10485"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q004",
+   "split": "lexical",
+   "question": "Where a crop loss is between 33% and 50%, what is the maximum repayment period allowed, including the moratorium?",
+   "doc_id": "11037",
+   "answer": "up to 2 years",
+   "gold_chunks": [
+    302
+   ],
+   "retrieved": [
+    302,
+    10840,
+    299,
+    301,
+    9999,
+    303,
+    10841,
+    3503,
+    5590,
+    28205
+   ],
+   "retrieved_docs": [
+    "11037",
+    "13028",
+    "11037",
+    "11037",
+    "13018",
+    "11037",
+    "13028",
+    "12948",
+    "12974",
+    "13522"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q005",
+   "split": "lexical",
+   "question": "If the crop loss is 50% or more, what is the maximum period by which repayment may be extended?",
+   "doc_id": "11037",
+   "answer": "5 years",
+   "gold_chunks": [
+    302,
+    305
+   ],
+   "retrieved": [
+    302,
+    299,
+    301,
+    28207,
+    28242,
+    28278,
+    28309,
+    28203,
+    28238,
+    28274
+   ],
+   "retrieved_docs": [
+    "11037",
+    "11037",
+    "11037",
+    "13522",
+    "13523",
+    "13524",
+    "13525",
+    "13522",
+    "13523",
+    "13524"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q006",
+   "split": "lexical",
+   "question": "What is the investment ceiling in plant and machinery for an enterprise to be classified as a medium enterprise?",
+   "doc_id": "11060",
+   "answer": "\u20b9125 crore",
+   "gold_chunks": [
+    333,
+    334
+   ],
+   "retrieved": [
+    333,
+    334,
+    1012,
+    26824,
+    29235,
+    31540,
+    10859,
+    20076,
+    24841,
+    26825
+   ],
+   "retrieved_docs": [
+    "11060",
+    "11060",
+    "12799",
+    "13167",
+    "13599",
+    "13641",
+    "13028",
+    "13124",
+    "13156",
+    "13167"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q007",
+   "split": "lexical",
+   "question": "Up to what loan amount are banks barred from accepting collateral security from MSE units?",
+   "doc_id": "11060",
+   "answer": "\u20b920 lakh",
+   "gold_chunks": [
+    336,
+    337
+   ],
+   "retrieved": [
+    337,
+    336,
+    356,
+    340,
+    338,
+    346,
+    341,
+    28313,
+    28246,
+    28282
+   ],
+   "retrieved_docs": [
+    "11060",
+    "11060",
+    "11060",
+    "11060",
+    "11060",
+    "11060",
+    "11060",
+    "13525",
+    "13523",
+    "13524"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q008",
+   "split": "lexical",
+   "question": "Up to what share of ANBC is lending to medium enterprises, social infrastructure and renewable energy counted for priority sector achievement?",
+   "doc_id": "11959",
+   "answer": "15 per cent of ANBC",
+   "gold_chunks": [
+    408,
+    409,
+    410
+   ],
+   "retrieved": [
+    409,
+    988,
+    408,
+    400,
+    997,
+    407,
+    981,
+    980,
+    1022,
+    1065
+   ],
+   "retrieved_docs": [
+    "11959",
+    "12799",
+    "11959",
+    "11959",
+    "12799",
+    "11959",
+    "12799",
+    "12799",
+    "12799",
+    "12799"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q009",
+   "split": "lexical",
+   "question": "What priority sector target is prescribed for small and marginal farmers?",
+   "doc_id": "11959",
+   "answer": "10 percent",
+   "gold_chunks": [
+    410,
+    456
+   ],
+   "retrieved": [
+    428,
+    1065,
+    1064,
+    491,
+    411,
+    30778,
+    997,
+    1009,
+    1079,
+    410
+   ],
+   "retrieved_docs": [
+    "11959",
+    "12799",
+    "12799",
+    "11959",
+    "11959",
+    "13629",
+    "12799",
+    "12799",
+    "12799",
+    "11959"
+   ],
+   "rank": 10,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q010",
+   "split": "lexical",
+   "question": "Over what period does borrowing or lending count as term money?",
+   "doc_id": "12061",
+   "answer": "exceeding 14 days and up to one year",
+   "gold_chunks": [
+    511,
+    512
+   ],
+   "retrieved": [
+    32252,
+    513,
+    18850,
+    23461,
+    16437,
+    515,
+    32248,
+    24336,
+    510,
+    516
+   ],
+   "retrieved_docs": [
+    "13769",
+    "12061",
+    "13115",
+    "13147",
+    "13093",
+    "12061",
+    "13769",
+    "13152",
+    "12061",
+    "12061"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q011",
+   "split": "lexical",
+   "question": "For small finance banks, what is the prudential limit on call and notice money on any single day, as a share of capital funds?",
+   "doc_id": "12061",
+   "answer": "125% of capital funds on any given day",
+   "gold_chunks": [
+    514,
+    523,
+    524
+   ],
+   "retrieved": [
+    514,
+    32253,
+    19584,
+    513,
+    523,
+    32254,
+    32251,
+    515,
+    24336,
+    32250
+   ],
+   "retrieved_docs": [
+    "12061",
+    "13769",
+    "13120",
+    "12061",
+    "12061",
+    "13769",
+    "13769",
+    "12061",
+    "13152",
+    "13769"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q012",
+   "split": "lexical",
+   "question": "What minimum positive net worth must a non-bank entity have when applying for authorisation under the Payment and Settlement Systems Act?",
+   "doc_id": "12156",
+   "answer": "Rs.5 crore",
+   "gold_chunks": [
+    555,
+    556
+   ],
+   "retrieved": [
+    555,
+    557,
+    556,
+    558,
+    559,
+    32223,
+    32222,
+    1102,
+    1138,
+    32504
+   ],
+   "retrieved_docs": [
+    "12156",
+    "12156",
+    "12156",
+    "12156",
+    "12156",
+    "13762",
+    "13762",
+    "12870",
+    "12896",
+    "13806"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q013",
+   "split": "lexical",
+   "question": "By when must a newly authorised payment system operator reach a net worth of Rs.15 crore?",
+   "doc_id": "12156",
+   "answer": "end of the third financial year",
+   "gold_chunks": [
+    556
+   ],
+   "retrieved": [
+    557,
+    558,
+    556,
+    1102,
+    1103,
+    1189,
+    11022,
+    28330,
+    32516,
+    26855
+   ],
+   "retrieved_docs": [
+    "12156",
+    "12156",
+    "12156",
+    "12870",
+    "12870",
+    "12896",
+    "13030",
+    "13526",
+    "13807",
+    "13168"
+   ],
+   "rank": 3,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q014",
+   "split": "lexical",
+   "question": "Up to what tenor are plain vanilla foreign exchange forwards and European options exempt from mandatory product due diligence?",
+   "doc_id": "12163",
+   "answer": "13 months",
+   "gold_chunks": [
+    694
+   ],
+   "retrieved": [
+    694,
+    21753,
+    4809,
+    194,
+    20360,
+    25165,
+    161,
+    17455,
+    176,
+    4430
+   ],
+   "retrieved_docs": [
+    "12163",
+    "13136",
+    "12966",
+    "10485",
+    "13126",
+    "13158",
+    "10485",
+    "13105",
+    "10485",
+    "12959"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q015",
+   "split": "lexical",
+   "question": "How much advance notice must a financial benchmark administrator give before a change of methodology takes effect?",
+   "doc_id": "12581",
+   "answer": "at least 15 days",
+   "gold_chunks": [
+    761,
+    773,
+    774
+   ],
+   "retrieved": [
+    750,
+    761,
+    13226,
+    773,
+    774,
+    28377,
+    27089,
+    7546,
+    9390,
+    11737
+   ],
+   "retrieved_docs": [
+    "12581",
+    "12581",
+    "13057",
+    "12581",
+    "12581",
+    "13552",
+    "13214",
+    "12987",
+    "13013",
+    "13039"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q016",
+   "split": "lexical",
+   "question": "For how long may a deputy internal ombudsman act in the internal ombudsman's temporary absence?",
+   "doc_id": "12586",
+   "answer": "15 working days",
+   "gold_chunks": [
+    804,
+    805
+   ],
+   "retrieved": [
+    805,
+    804,
+    807,
+    810,
+    27150,
+    27187,
+    27224,
+    27336,
+    27299,
+    806
+   ],
+   "retrieved_docs": [
+    "12586",
+    "12586",
+    "12586",
+    "12586",
+    "13271",
+    "13272",
+    "13273",
+    "13276",
+    "13275",
+    "12586"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q017",
+   "split": "lexical",
+   "question": "What is the ceiling on total subscription by all individuals in a primary issuance of commercial paper or NCDs?",
+   "doc_id": "12592",
+   "answer": "25 per cent of the total amount issued",
+   "gold_chunks": [
+    851
+   ],
+   "retrieved": [
+    851,
+    2342,
+    1829,
+    855,
+    850,
+    1831,
+    5690,
+    2356,
+    861,
+    854
+   ],
+   "retrieved_docs": [
+    "12592",
+    "12938",
+    "12931",
+    "12592",
+    "12592",
+    "12931",
+    "12975",
+    "12938",
+    "12592",
+    "12592"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q018",
+   "split": "lexical",
+   "question": "What minimum credit rating is required for the issuance of commercial paper and NCDs?",
+   "doc_id": "12592",
+   "answer": "A3",
+   "gold_chunks": [
+    854
+   ],
+   "retrieved": [
+    2342,
+    854,
+    10213,
+    867,
+    850,
+    864,
+    1829,
+    5690,
+    2356,
+    5686
+   ],
+   "retrieved_docs": [
+    "12938",
+    "12592",
+    "13021",
+    "12592",
+    "12592",
+    "12592",
+    "12931",
+    "12975",
+    "12938",
+    "12975"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q019",
+   "split": "lexical",
+   "question": "What is the maximum combined minimum transfer amount that covered entities may apply for variation margin and initial margin?",
+   "doc_id": "12682",
+   "answer": "\u20b94.5 crore",
+   "gold_chunks": [
+    918,
+    919
+   ],
+   "retrieved": [
+    918,
+    919,
+    911,
+    21090,
+    26154,
+    910,
+    7248,
+    926,
+    917,
+    921
+   ],
+   "retrieved_docs": [
+    "12682",
+    "12682",
+    "12682",
+    "13127",
+    "13159",
+    "12682",
+    "12983",
+    "12682",
+    "12682",
+    "12682"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q020",
+   "split": "lexical",
+   "question": "Within the agriculture priority sector target, what share is prescribed for non-corporate farmers?",
+   "doc_id": "12799",
+   "answer": "14 percent",
+   "gold_chunks": [
+    997,
+    998,
+    999
+   ],
+   "retrieved": [
+    997,
+    491,
+    413,
+    1065,
+    490,
+    1079,
+    986,
+    428,
+    998,
+    1009
+   ],
+   "retrieved_docs": [
+    "12799",
+    "11959",
+    "11959",
+    "12799",
+    "11959",
+    "12799",
+    "12799",
+    "11959",
+    "12799",
+    "12799"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q021",
+   "split": "lexical",
+   "question": "How many days before commencing a new payment aggregator business must an entity intimate the Reserve Bank?",
+   "doc_id": "12896",
+   "answer": "at least 30 days",
+   "gold_chunks": [
+    1137
+   ],
+   "retrieved": [
+    1137,
+    32546,
+    9006,
+    13303,
+    11404,
+    15422,
+    17237,
+    21429,
+    26581,
+    26502
+   ],
+   "retrieved_docs": [
+    "12896",
+    "13808",
+    "13008",
+    "13059",
+    "13034",
+    "13083",
+    "13101",
+    "13131",
+    "13163",
+    "13162"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q022",
+   "split": "lexical",
+   "question": "What net worth must a payment aggregator attain by the end of the third financial year after grant of authorisation?",
+   "doc_id": "12896",
+   "answer": "\u20b925 crore",
+   "gold_chunks": [
+    1138
+   ],
+   "retrieved": [
+    1138,
+    1139,
+    556,
+    558,
+    549,
+    550,
+    557,
+    562,
+    1102,
+    28188
+   ],
+   "retrieved_docs": [
+    "12896",
+    "12896",
+    "12156",
+    "12156",
+    "12156",
+    "12156",
+    "12156",
+    "12156",
+    "12870",
+    "13502"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q023",
+   "split": "lexical",
+   "question": "What is the maximum one-time membership fee a credit information company may charge credit institutions?",
+   "doc_id": "12926",
+   "answer": "\u20b910,000",
+   "gold_chunks": [
+    1328
+   ],
+   "retrieved": [
+    1328,
+    4006,
+    19729,
+    1599,
+    6105,
+    8447,
+    10534,
+    12741,
+    14823,
+    24488
+   ],
+   "retrieved_docs": [
+    "12926",
+    "12955",
+    "13122",
+    "12929",
+    "12980",
+    "13000",
+    "13026",
+    "13051",
+    "13076",
+    "13154"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q024",
+   "split": "lexical",
+   "question": "At what transaction amount do the specified checks apply to a walk-in customer of an asset reconstruction company?",
+   "doc_id": "12927",
+   "answer": "\u20b950,000",
+   "gold_chunks": [
+    1441,
+    1466,
+    1467
+   ],
+   "retrieved": [
+    1466,
+    1666,
+    1809,
+    7742,
+    9592,
+    11945,
+    4961,
+    1596,
+    4782,
+    2947
+   ],
+   "retrieved_docs": [
+    "12927",
+    "12930",
+    "12930",
+    "12988",
+    "13014",
+    "13040",
+    "12969",
+    "12929",
+    "12965",
+    "12943"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q025",
+   "split": "lexical",
+   "question": "How old may an Aadhaar XML file or secure QR code be at the time of offline verification?",
+   "doc_id": "12927",
+   "answer": "three working days",
+   "gold_chunks": [
+    1496,
+    1497
+   ],
+   "retrieved": [
+    7774,
+    2977,
+    5021,
+    9624,
+    11977,
+    13848,
+    16127,
+    18110,
+    22699,
+    1496
+   ],
+   "retrieved_docs": [
+    "12988",
+    "12943",
+    "12969",
+    "13014",
+    "13040",
+    "13064",
+    "13090",
+    "13109",
+    "13141",
+    "12927"
+   ],
+   "rank": 10,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "q026",
+   "split": "lexical",
+   "question": "Above what loan amount are self help group members' credit information reported?",
+   "doc_id": "12929",
+   "answer": "\u20b91,00,000",
+   "gold_chunks": [
+    1614
+   ],
+   "retrieved": [
+    1348,
+    1351,
+    8462,
+    10549,
+    12756,
+    14838,
+    19743,
+    24503,
+    1611,
+    4017
+   ],
+   "retrieved_docs": [
+    "12926",
+    "12926",
+    "13000",
+    "13026",
+    "13051",
+    "13076",
+    "13122",
+    "13154",
+    "12929",
+    "12955"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "q027",
+   "split": "lexical",
+   "question": "What is the planning period allowed to an asset reconstruction company for formulating a plan to realise acquired financial assets?",
+   "doc_id": "12930",
+   "answer": "six months",
+   "gold_chunks": [
+    1674,
+    1675,
+    1681,
+    1730,
+    1731
+   ],
+   "retrieved": [
+    1674,
+    1745,
+    1675,
+    1746,
+    1697,
+    1688,
+    1666,
+    18530,
+    23140,
+    26509
+   ],
+   "retrieved_docs": [
+    "12930",
+    "12930",
+    "12930",
+    "12930",
+    "12930",
+    "12930",
+    "12930",
+    "13113",
+    "13145",
+    "13162"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q028",
+   "split": "lexical",
+   "question": "What minimum net owned fund must an asset reconstruction company have to commence securitisation or asset reconstruction business?",
+   "doc_id": "12930",
+   "answer": "\u20b9300 crore",
+   "gold_chunks": [
+    1682,
+    1683
+   ],
+   "retrieved": [
+    1682,
+    1666,
+    1681,
+    2438,
+    1688,
+    1665,
+    4782,
+    1810,
+    1683,
+    4607
+   ],
+   "retrieved_docs": [
+    "12930",
+    "12930",
+    "12930",
+    "12939",
+    "12930",
+    "12930",
+    "12965",
+    "12930",
+    "12930",
+    "12961"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q029",
+   "split": "lexical",
+   "question": "What is the minimum subscription per investor for private placement of NCDs by an asset reconstruction company?",
+   "doc_id": "12931",
+   "answer": "\u20b920,000",
+   "gold_chunks": [
+    1828,
+    1829
+   ],
+   "retrieved": [
+    1829,
+    1828,
+    851,
+    1830,
+    1831,
+    2178,
+    1832,
+    1834,
+    1666,
+    2345
+   ],
+   "retrieved_docs": [
+    "12931",
+    "12931",
+    "12592",
+    "12931",
+    "12931",
+    "12937",
+    "12931",
+    "12931",
+    "12930",
+    "12938"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q030",
+   "split": "lexical",
+   "question": "How many subscribers are permitted in a financial year for NCDs with a maximum subscription below one crore rupees?",
+   "doc_id": "12931",
+   "answer": "200 subscribers",
+   "gold_chunks": [
+    1829
+   ],
+   "retrieved": [
+    1829,
+    1828,
+    2341,
+    2342,
+    2356,
+    1830,
+    850,
+    16115,
+    6441,
+    4325
+   ],
+   "retrieved_docs": [
+    "12931",
+    "12931",
+    "12938",
+    "12938",
+    "12938",
+    "12931",
+    "12592",
+    "13090",
+    "12983",
+    "12958"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q031",
+   "split": "lexical",
+   "question": "What minimum share of the total paid-up equity capital of a NOFHC must be owned by the promoter group?",
+   "doc_id": "12932",
+   "answer": "51 per cent",
+   "gold_chunks": [
+    1876,
+    1877,
+    1879,
+    1880
+   ],
+   "retrieved": [
+    26858,
+    1877,
+    1902,
+    1880,
+    1876,
+    26857,
+    15593,
+    17401,
+    21613,
+    26784
+   ],
+   "retrieved_docs": [
+    "13168",
+    "12932",
+    "12932",
+    "12932",
+    "12932",
+    "13168",
+    "13086",
+    "13104",
+    "13134",
+    "13166"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q032",
+   "split": "lexical",
+   "question": "What minimum share of the directors of a NOFHC must be totally independent of the promoter group?",
+   "doc_id": "12932",
+   "answer": "50 per cent",
+   "gold_chunks": [
+    1880,
+    1881,
+    1886
+   ],
+   "retrieved": [
+    1886,
+    26858,
+    26857,
+    1902,
+    1879,
+    1878,
+    1875,
+    1880,
+    1883,
+    1877
+   ],
+   "retrieved_docs": [
+    "12932",
+    "13168",
+    "13168",
+    "12932",
+    "12932",
+    "12932",
+    "12932",
+    "12932",
+    "12932",
+    "12932"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q033",
+   "split": "lexical",
+   "question": "What minimum share of total assets must an NBFC-MFI hold as qualifying assets?",
+   "doc_id": "12933",
+   "answer": "60 percent",
+   "gold_chunks": [
+    1921,
+    1922,
+    1925
+   ],
+   "retrieved": [
+    1925,
+    1924,
+    1926,
+    4734,
+    21651,
+    1921,
+    21895,
+    11205,
+    1930,
+    8751
+   ],
+   "retrieved_docs": [
+    "12933",
+    "12933",
+    "12933",
+    "12965",
+    "13135",
+    "12933",
+    "13137",
+    "13030",
+    "12933",
+    "13004"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q034",
+   "split": "lexical",
+   "question": "What capital adequacy ratio must an NBFC-MFI maintain on an ongoing basis?",
+   "doc_id": "12933",
+   "answer": "15 per cent",
+   "gold_chunks": [
+    1929
+   ],
+   "retrieved": [
+    15169,
+    1742,
+    6370,
+    1929,
+    20398,
+    2241,
+    25210,
+    8751,
+    7231,
+    21651
+   ],
+   "retrieved_docs": [
+    "13080",
+    "12930",
+    "12983",
+    "12933",
+    "13127",
+    "12938",
+    "13159",
+    "13004",
+    "12983",
+    "13135"
+   ],
+   "rank": 4,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q035",
+   "split": "lexical",
+   "question": "What net owned fund does a company need to be registered as an NBFC-P2P?",
+   "doc_id": "12934",
+   "answer": "rupees two crore",
+   "gold_chunks": [
+    1962,
+    1963
+   ],
+   "retrieved": [
+    1963,
+    4317,
+    1962,
+    2438,
+    4772,
+    20141,
+    24943,
+    1669,
+    2111,
+    2021
+   ],
+   "retrieved_docs": [
+    "12934",
+    "12958",
+    "12934",
+    "12939",
+    "12965",
+    "13124",
+    "13156",
+    "12930",
+    "12936",
+    "12935"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q036",
+   "split": "lexical",
+   "question": "What is the cap on a single lender's aggregate exposure to all borrowers across P2P platforms?",
+   "doc_id": "12934",
+   "answer": "\u20b950,00,000",
+   "gold_chunks": [
+    1973,
+    1974
+   ],
+   "retrieved": [
+    1974,
+    1973,
+    1959,
+    4270,
+    1977,
+    24311,
+    1975,
+    1979,
+    20958,
+    1976
+   ],
+   "retrieved_docs": [
+    "12934",
+    "12934",
+    "12934",
+    "12957",
+    "12934",
+    "13152",
+    "12934",
+    "12934",
+    "13127",
+    "12934"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q037",
+   "split": "lexical",
+   "question": "What minimum net owned fund must a mortgage guarantee company have at the time of commencement of business?",
+   "doc_id": "12935",
+   "answer": "\u20b9100 crore",
+   "gold_chunks": [
+    2034,
+    2043,
+    2044
+   ],
+   "retrieved": [
+    2043,
+    2021,
+    2438,
+    2034,
+    2111,
+    2029,
+    1963,
+    9,
+    1682,
+    4090
+   ],
+   "retrieved_docs": [
+    "12935",
+    "12935",
+    "12939",
+    "12935",
+    "12936",
+    "12935",
+    "12934",
+    "10476",
+    "12930",
+    "12956"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q038",
+   "split": "lexical",
+   "question": "What share of risk weighted assets must a mortgage guarantee company hold as Tier 1 capital?",
+   "doc_id": "12935",
+   "answer": "six per cent",
+   "gold_chunks": [
+    2044
+   ],
+   "retrieved": [
+    2030,
+    26728,
+    7947,
+    9806,
+    15539,
+    2089,
+    2021,
+    2447,
+    8751,
+    18327
+   ],
+   "retrieved_docs": [
+    "12935",
+    "13165",
+    "12990",
+    "13016",
+    "13085",
+    "12935",
+    "12935",
+    "12939",
+    "13004",
+    "13111"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q039",
+   "split": "lexical",
+   "question": "How long is an in-principle approval issued by the Reserve Bank valid?",
+   "doc_id": "12936",
+   "answer": "twelve months",
+   "gold_chunks": [
+    2114
+   ],
+   "retrieved": [
+    561,
+    2114,
+    1966,
+    562,
+    26876,
+    21673,
+    1965,
+    32283,
+    560,
+    26877
+   ],
+   "retrieved_docs": [
+    "12156",
+    "12936",
+    "12934",
+    "12156",
+    "13168",
+    "13135",
+    "12934",
+    "13772",
+    "12156",
+    "13168"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q040",
+   "split": "lexical",
+   "question": "How often must an information system audit be conducted by CISA certified external auditors?",
+   "doc_id": "12936",
+   "answer": "at least once in two years",
+   "gold_chunks": [
+    2128
+   ],
+   "retrieved": [
+    32097,
+    2128,
+    1991,
+    1992,
+    31403,
+    1118,
+    30266,
+    29467,
+    30810,
+    29278
+   ],
+   "retrieved_docs": [
+    "13751",
+    "12936",
+    "12934",
+    "12934",
+    "13639",
+    "12870",
+    "13621",
+    "13605",
+    "13630",
+    "13601"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q041",
+   "split": "lexical",
+   "question": "What total asset threshold makes a core investment company a CIC?",
+   "doc_id": "12937",
+   "answer": "not less than \u20b9100 crore",
+   "gold_chunks": [
+    2166,
+    2167
+   ],
+   "retrieved": [
+    4728,
+    2166,
+    2150,
+    4742,
+    2149,
+    4790,
+    3106,
+    4791,
+    4743,
+    2182
+   ],
+   "retrieved_docs": [
+    "12965",
+    "12937",
+    "12937",
+    "12965",
+    "12937",
+    "12965",
+    "12945",
+    "12965",
+    "12965",
+    "12937"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q042",
+   "split": "lexical",
+   "question": "What floor applies to the credit conversion factor for interest rate contracts with residual maturity over one year?",
+   "doc_id": "12938",
+   "answer": "1.0 per cent",
+   "gold_chunks": [
+    2251,
+    2252,
+    2313
+   ],
+   "retrieved": [
+    2250,
+    2251,
+    20646,
+    25538,
+    8821,
+    6667,
+    15194,
+    11102,
+    2304,
+    15195
+   ],
+   "retrieved_docs": [
+    "12938",
+    "12938",
+    "13127",
+    "13159",
+    "13004",
+    "12983",
+    "13080",
+    "13030",
+    "12938",
+    "13080"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q043",
+   "split": "lexical",
+   "question": "What minimum share of net assets must a housing finance company hold as housing finance for individuals?",
+   "doc_id": "12939",
+   "answer": "50%",
+   "gold_chunks": [
+    2424
+   ],
+   "retrieved": [
+    3772,
+    2438,
+    2423,
+    2484,
+    2532,
+    2534,
+    2419,
+    2535,
+    2424,
+    2538
+   ],
+   "retrieved_docs": [
+    "12952",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939"
+   ],
+   "rank": 9,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q044",
+   "split": "lexical",
+   "question": "What credit conversion factor applies to the undisbursed amount of housing loans for housing finance companies?",
+   "doc_id": "12939",
+   "answer": "50 per cent",
+   "gold_chunks": [
+    2424,
+    2451,
+    2452
+   ],
+   "retrieved": [
+    2452,
+    2451,
+    2494,
+    2535,
+    2475,
+    2423,
+    3772,
+    10708,
+    18379,
+    20023
+   ],
+   "retrieved_docs": [
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12939",
+    "12952",
+    "13028",
+    "13111",
+    "13124"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q045",
+   "split": "lexical",
+   "question": "Within how many days must an NBFC convey its objection, if any, to a borrower's request to transfer the borrowal account?",
+   "doc_id": "12942",
+   "answer": "21 days",
+   "gold_chunks": [
+    2818
+   ],
+   "retrieved": [
+    2818,
+    22499,
+    17912,
+    11608,
+    4914,
+    14301,
+    18709,
+    23318,
+    3862,
+    3388
+   ],
+   "retrieved_docs": [
+    "12942",
+    "13140",
+    "13108",
+    "13039",
+    "12968",
+    "13069",
+    "13114",
+    "13146",
+    "12952",
+    "12947"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q046",
+   "split": "lexical",
+   "question": "At what transaction amount do the specified checks apply to a walk-in customer?",
+   "doc_id": "12943",
+   "answer": "\u20b950,000",
+   "gold_chunks": [
+    2916,
+    2946,
+    2947,
+    2982,
+    2983,
+    3058,
+    3059,
+    3063,
+    3072,
+    3073,
+    3074
+   ],
+   "retrieved": [
+    1466,
+    7742,
+    9592,
+    11945,
+    4961,
+    2947,
+    13817,
+    16096,
+    18079,
+    22668
+   ],
+   "retrieved_docs": [
+    "12927",
+    "12988",
+    "13014",
+    "13040",
+    "12969",
+    "12943",
+    "13064",
+    "13090",
+    "13109",
+    "13141"
+   ],
+   "rank": 6,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "q047",
+   "split": "lexical",
+   "question": "What minimum CRAR must a standalone primary dealer maintain in each of the four quarters of the year for which it proposes dividend?",
+   "doc_id": "12944",
+   "answer": "20 per cent",
+   "gold_chunks": [
+    3088,
+    3089,
+    3096
+   ],
+   "retrieved": [
+    3095,
+    3096,
+    3088,
+    3089,
+    21645,
+    226,
+    6384,
+    8767,
+    11044,
+    171
+   ],
+   "retrieved_docs": [
+    "12944",
+    "12944",
+    "12944",
+    "12944",
+    "13135",
+    "10485",
+    "12983",
+    "13004",
+    "13030",
+    "10485"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q048",
+   "split": "lexical",
+   "question": "Beyond how many days overdue may an NBFC not defer recognition of a significant increase in credit risk?",
+   "doc_id": "12945",
+   "answer": "60 days",
+   "gold_chunks": [
+    3119,
+    3120
+   ],
+   "retrieved": [
+    3120,
+    3119,
+    1787,
+    1788,
+    27947,
+    3118,
+    27946,
+    1786,
+    28041,
+    27943
+   ],
+   "retrieved_docs": [
+    "12945",
+    "12945",
+    "12930",
+    "12930",
+    "13400",
+    "12945",
+    "13400",
+    "12930",
+    "13400",
+    "13400"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q049",
+   "split": "lexical",
+   "question": "Which part of the resolution of stressed assets directions applies to a non-deposit taking NBFC with asset size below five hundred crore rupees?",
+   "doc_id": "12947",
+   "answer": "Part B",
+   "gold_chunks": [
+    3284,
+    3293,
+    3418,
+    3419
+   ],
+   "retrieved": [
+    3293,
+    3418,
+    3284,
+    3281,
+    18530,
+    23140,
+    4742,
+    3302,
+    5334,
+    4746
+   ],
+   "retrieved_docs": [
+    "12947",
+    "12947",
+    "12947",
+    "12947",
+    "13113",
+    "13145",
+    "12965",
+    "12947",
+    "12972",
+    "12965"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q050",
+   "split": "lexical",
+   "question": "After how long does interest remaining overdue make an asset a non-performing asset?",
+   "doc_id": "12948",
+   "answer": "more than 180 days",
+   "gold_chunks": [
+    3506,
+    3507,
+    3508,
+    3509
+   ],
+   "retrieved": [
+    14302,
+    3509,
+    3512,
+    2024,
+    5472,
+    1932,
+    8128,
+    3506,
+    10098,
+    8129
+   ],
+   "retrieved_docs": [
+    "13069",
+    "12948",
+    "12948",
+    "12935",
+    "12973",
+    "12933",
+    "12993",
+    "12948",
+    "13019",
+    "12993"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q051",
+   "split": "lexical",
+   "question": "At what rate is the depreciated value of an asset computed per annum on a straight-line method?",
+   "doc_id": "12948",
+   "answer": "20 percent per annum",
+   "gold_chunks": [
+    3492
+   ],
+   "retrieved": [
+    3492,
+    3806,
+    5908,
+    19484,
+    24131,
+    25549,
+    2170,
+    2425,
+    3442,
+    10003
+   ],
+   "retrieved_docs": [
+    "12948",
+    "12952",
+    "12977",
+    "13119",
+    "13151",
+    "13159",
+    "12937",
+    "12939",
+    "12947",
+    "13018"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q052",
+   "split": "lexical",
+   "question": "Below what asset size are NBFCs exempt from the liquidity risk management chapter?",
+   "doc_id": "12949",
+   "answer": "\u20b9100 crore",
+   "gold_chunks": [
+    3535
+   ],
+   "retrieved": [
+    3535,
+    28845,
+    28841,
+    4748,
+    3568,
+    4741,
+    28846,
+    4742,
+    3170,
+    14379
+   ],
+   "retrieved_docs": [
+    "12949",
+    "13592",
+    "13592",
+    "12965",
+    "12949",
+    "12965",
+    "13592",
+    "12965",
+    "12945",
+    "13070"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q053",
+   "split": "lexical",
+   "question": "At what value are shares of an investee company valued where its balance sheet is unavailable for two years?",
+   "doc_id": "12950",
+   "answer": "\u20b91",
+   "gold_chunks": [
+    3604
+   ],
+   "retrieved": [
+    2075,
+    3604,
+    14532,
+    19203,
+    23840,
+    2465,
+    5449,
+    18649,
+    23258,
+    3410
+   ],
+   "retrieved_docs": [
+    "12935",
+    "12950",
+    "13071",
+    "13116",
+    "13148",
+    "12939",
+    "12972",
+    "13113",
+    "13145",
+    "12947"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q054",
+   "split": "lexical",
+   "question": "What is the minimum retention requirement for residential mortgage backed securities, irrespective of original maturity?",
+   "doc_id": "12951",
+   "answer": "5 per cent",
+   "gold_chunks": [
+    3648,
+    3649,
+    3650,
+    3706,
+    3724
+   ],
+   "retrieved": [
+    3648,
+    5753,
+    19336,
+    23975,
+    19337,
+    3649,
+    5754,
+    23974,
+    14555,
+    16615
+   ],
+   "retrieved_docs": [
+    "12951",
+    "12976",
+    "13118",
+    "13150",
+    "13118",
+    "12951",
+    "12976",
+    "13150",
+    "13071",
+    "13094"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q055",
+   "split": "lexical",
+   "question": "How many days after issuance can a credit card remain unactivated before the issuer must seek OTP based consent?",
+   "doc_id": "13155",
+   "answer": "30 days",
+   "gold_chunks": [
+    24578,
+    24592,
+    24593,
+    24603,
+    24604,
+    24614,
+    24637,
+    24642
+   ],
+   "retrieved": [
+    4098,
+    10628,
+    12831,
+    19819,
+    24578,
+    4097,
+    10627,
+    12830,
+    19818,
+    24577
+   ],
+   "retrieved_docs": [
+    "12956",
+    "13027",
+    "13052",
+    "13123",
+    "13155",
+    "12956",
+    "13027",
+    "13052",
+    "13123",
+    "13155"
+   ],
+   "rank": 5,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q056",
+   "split": "lexical",
+   "question": "What is the maximum variation between sources and uses of funds in the fortnightly return before a bank must explain it?",
+   "doc_id": "13160",
+   "answer": "20 percent",
+   "gold_chunks": [
+    26340,
+    26341
+   ],
+   "retrieved": [
+    15322,
+    8891,
+    17115,
+    21261,
+    26340,
+    13201,
+    11289,
+    88,
+    905,
+    20966
+   ],
+   "retrieved_docs": [
+    "13081",
+    "13005",
+    "13098",
+    "13128",
+    "13160",
+    "13056",
+    "13031",
+    "10476",
+    "12682",
+    "13127"
+   ],
+   "rank": 5,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q057",
+   "split": "lexical",
+   "question": "How many days' time must an urban co-operative bank give a person to respond to a show cause notice before declaring them a fraud?",
+   "doc_id": "13614",
+   "answer": "not less than 21 days",
+   "gold_chunks": [
+    29865
+   ],
+   "retrieved": [
+    14169,
+    18465,
+    23075,
+    3235,
+    5271,
+    9912,
+    12289,
+    30363,
+    28718,
+    29307
+   ],
+   "retrieved_docs": [
+    "13067",
+    "13112",
+    "13144",
+    "12946",
+    "12971",
+    "13017",
+    "13042",
+    "13623",
+    "13590",
+    "13602"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "q058",
+   "split": "lexical",
+   "question": "Within how many days of classifying an incident as fraud must an urban co-operative bank furnish the fraud monitoring return?",
+   "doc_id": "13614",
+   "answer": "not later than 14 days",
+   "gold_chunks": [
+    29890
+   ],
+   "retrieved": [
+    29444,
+    30243,
+    29009,
+    28634,
+    31378,
+    29603,
+    30947,
+    30787,
+    29055,
+    31547
+   ],
+   "retrieved_docs": [
+    "13604",
+    "13620",
+    "13595",
+    "13587",
+    "13638",
+    "13607",
+    "13632",
+    "13629",
+    "13596",
+    "13641"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "q059",
+   "split": "lexical",
+   "question": "Above what end-of-day savings bank balance may a bank offer differential interest rates?",
+   "doc_id": "13125",
+   "answer": "\u20b91 lakh",
+   "gold_chunks": [
+    20306
+   ],
+   "retrieved": [
+    16709,
+    10972,
+    13039,
+    15049,
+    20306,
+    25110,
+    8700,
+    8712,
+    10984,
+    13052
+   ],
+   "retrieved_docs": [
+    "13096",
+    "13029",
+    "13054",
+    "13079",
+    "13125",
+    "13157",
+    "13003",
+    "13003",
+    "13029",
+    "13054"
+   ],
+   "rank": 5,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "q060",
+   "split": "lexical",
+   "question": "What is the holding threshold in paid-up share capital for a person to be a major shareholder of a small finance bank?",
+   "doc_id": "13121",
+   "answer": "10 per cent or more",
+   "gold_chunks": [
+    19627,
+    19652
+   ],
+   "retrieved": [
+    10442,
+    3944,
+    24379,
+    10441,
+    15570,
+    17378,
+    21590,
+    26761,
+    19627,
+    24380
+   ],
+   "retrieved_docs": [
+    "13025",
+    "12954",
+    "13153",
+    "13025",
+    "13086",
+    "13104",
+    "13134",
+    "13166",
+    "13121",
+    "13153"
+   ],
+   "rank": 9,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p001",
+   "split": "paraphrase",
+   "question": "What is the capital floor for a firm that wants to deal in government securities as its main business?",
+   "doc_id": "10476",
+   "answer": "Rs.150 crore",
+   "gold_chunks": [
+    5,
+    6,
+    85
+   ],
+   "retrieved": [
+    80,
+    2377,
+    20135,
+    24937,
+    28007,
+    386,
+    10307,
+    723,
+    8264,
+    29817
+   ],
+   "retrieved_docs": [
+    "10476",
+    "12938",
+    "13124",
+    "13156",
+    "13400",
+    "11500",
+    "13021",
+    "12580",
+    "12995",
+    "13612"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p002",
+   "split": "paraphrase",
+   "question": "What portion of a dealer applicant's overall business must already come from trading government securities?",
+   "doc_id": "10476",
+   "answer": "15 per cent of its total turnover",
+   "gold_chunks": [
+    6,
+    7
+   ],
+   "retrieved": [
+    246,
+    15250,
+    21646,
+    5610,
+    4,
+    11120,
+    6,
+    10266,
+    132,
+    25763
+   ],
+   "retrieved_docs": [
+    "10485",
+    "13080",
+    "13135",
+    "12975",
+    "10476",
+    "13030",
+    "10476",
+    "13021",
+    "10476",
+    "13159"
+   ],
+   "rank": 7,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p003",
+   "split": "paraphrase",
+   "question": "For how long must banks keep the paperwork they collect from customers on foreign exchange deals?",
+   "doc_id": "10485",
+   "answer": "not less than two years",
+   "gold_chunks": [
+    189
+   ],
+   "retrieved": [
+    214,
+    7868,
+    27688,
+    156,
+    718,
+    25461,
+    150,
+    195,
+    31895,
+    707
+   ],
+   "retrieved_docs": [
+    "10485",
+    "12988",
+    "13399",
+    "10485",
+    "12427",
+    "13159",
+    "10485",
+    "10485",
+    "13705",
+    "12427"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p004",
+   "split": "paraphrase",
+   "question": "When a farmer's crop damage falls between a third and a half, how long at most may the loan repayment be stretched, including the initial pause?",
+   "doc_id": "11037",
+   "answer": "up to 2 years",
+   "gold_chunks": [
+    302
+   ],
+   "retrieved": [
+    28297,
+    28194,
+    28229,
+    300,
+    28266,
+    302,
+    27927,
+    18728,
+    23337,
+    28273
+   ],
+   "retrieved_docs": [
+    "13525",
+    "13522",
+    "13523",
+    "11037",
+    "13524",
+    "11037",
+    "13400",
+    "13114",
+    "13146",
+    "13524"
+   ],
+   "rank": 6,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p005",
+   "split": "paraphrase",
+   "question": "If a farmer loses half the crop or more, what is the longest extension of the repayment schedule allowed?",
+   "doc_id": "11037",
+   "answer": "5 years",
+   "gold_chunks": [
+    302,
+    305
+   ],
+   "retrieved": [
+    28297,
+    28194,
+    28229,
+    28251,
+    28287,
+    28266,
+    28215,
+    28317,
+    302,
+    27927
+   ],
+   "retrieved_docs": [
+    "13525",
+    "13522",
+    "13523",
+    "13523",
+    "13524",
+    "13524",
+    "13522",
+    "13525",
+    "11037",
+    "13400"
+   ],
+   "rank": 9,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p006",
+   "split": "paraphrase",
+   "question": "At what investment in plant and machinery does a firm stop being small and become medium?",
+   "doc_id": "11060",
+   "answer": "\u20b9125 crore",
+   "gold_chunks": [
+    333,
+    334
+   ],
+   "retrieved": [
+    333,
+    334,
+    27762,
+    6630,
+    16922,
+    12708,
+    3988,
+    6089,
+    10501,
+    14795
+   ],
+   "retrieved_docs": [
+    "11060",
+    "11060",
+    "13399",
+    "12983",
+    "13097",
+    "13050",
+    "12954",
+    "12979",
+    "13025",
+    "13075"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p007",
+   "split": "paraphrase",
+   "question": "Up to what ticket size must lenders avoid asking small manufacturing units for security?",
+   "doc_id": "11060",
+   "answer": "\u20b920 lakh",
+   "gold_chunks": [
+    336,
+    337
+   ],
+   "retrieved": [
+    3659,
+    5764,
+    19347,
+    23985,
+    31823,
+    21643,
+    22562,
+    17976,
+    3660,
+    5765
+   ],
+   "retrieved_docs": [
+    "12951",
+    "12976",
+    "13118",
+    "13150",
+    "13645",
+    "13135",
+    "13140",
+    "13108",
+    "12951",
+    "12976"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p008",
+   "split": "paraphrase",
+   "question": "How much of a bank's priority sector credit can come from medium industry, social infrastructure and green energy?",
+   "doc_id": "11959",
+   "answer": "15 per cent of ANBC",
+   "gold_chunks": [
+    408,
+    409,
+    410
+   ],
+   "retrieved": [
+    988,
+    409,
+    407,
+    980,
+    400,
+    981,
+    997,
+    408,
+    1020,
+    499
+   ],
+   "retrieved_docs": [
+    "12799",
+    "11959",
+    "11959",
+    "12799",
+    "11959",
+    "12799",
+    "12799",
+    "11959",
+    "12799",
+    "11959"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p009",
+   "split": "paraphrase",
+   "question": "How much of a bank's lending must go to small and marginal farmers?",
+   "doc_id": "11959",
+   "answer": "10 percent",
+   "gold_chunks": [
+    410,
+    456
+   ],
+   "retrieved": [
+    428,
+    1009,
+    986,
+    12420,
+    27923,
+    1065,
+    1064,
+    21643,
+    18725,
+    23334
+   ],
+   "retrieved_docs": [
+    "11959",
+    "12799",
+    "12799",
+    "13044",
+    "13400",
+    "12799",
+    "12799",
+    "13135",
+    "13114",
+    "13146"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p010",
+   "split": "paraphrase",
+   "question": "What is the longest period for which unsecured interbank funds can be lent and still count as term money?",
+   "doc_id": "12061",
+   "answer": "exceeding 14 days and up to one year",
+   "gold_chunks": [
+    511,
+    512
+   ],
+   "retrieved": [
+    512,
+    514,
+    32250,
+    32248,
+    1215,
+    32253,
+    32254,
+    1973,
+    32258,
+    510
+   ],
+   "retrieved_docs": [
+    "12061",
+    "12061",
+    "13769",
+    "13769",
+    "12920",
+    "13769",
+    "13769",
+    "12934",
+    "13769",
+    "12061"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p011",
+   "split": "paraphrase",
+   "question": "On a single day, how much can a small finance bank borrow or lend in the overnight and short-notice interbank market, relative to its capital?",
+   "doc_id": "12061",
+   "answer": "125% of capital funds on any given day",
+   "gold_chunks": [
+    514,
+    523,
+    524
+   ],
+   "retrieved": [
+    19566,
+    24288,
+    18915,
+    23558,
+    23543,
+    10892,
+    15,
+    24320,
+    20953,
+    18897
+   ],
+   "retrieved_docs": [
+    "13120",
+    "13152",
+    "13115",
+    "13147",
+    "13147",
+    "13028",
+    "10476",
+    "13152",
+    "13127",
+    "13115"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p012",
+   "split": "paraphrase",
+   "question": "How much capital must a non-bank company show when it applies for a licence to run a payment system?",
+   "doc_id": "12156",
+   "answer": "Rs.5 crore",
+   "gold_chunks": [
+    555,
+    556
+   ],
+   "retrieved": [
+    32053,
+    28186,
+    644,
+    32054,
+    32058,
+    32503,
+    32509,
+    885,
+    882,
+    32137
+   ],
+   "retrieved_docs": [
+    "13751",
+    "13502",
+    "12156",
+    "13751",
+    "13751",
+    "13806",
+    "13806",
+    "12616",
+    "12616",
+    "13751"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p013",
+   "split": "paraphrase",
+   "question": "By what point after getting that licence must the company reach fifteen crore in capital?",
+   "doc_id": "12156",
+   "answer": "end of the third financial year",
+   "gold_chunks": [
+    556
+   ],
+   "retrieved": [
+    21683,
+    21681,
+    21651,
+    2478,
+    21695,
+    26836,
+    9096,
+    26855,
+    1837,
+    2645
+   ],
+   "retrieved_docs": [
+    "13135",
+    "13135",
+    "13135",
+    "12939",
+    "13135",
+    "13167",
+    "13011",
+    "13168",
+    "12931",
+    "12939"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p014",
+   "split": "paraphrase",
+   "question": "Which short-dated currency hedging contracts are exempt from the mandatory product due diligence requirement?",
+   "doc_id": "12163",
+   "answer": "13 months",
+   "gold_chunks": [
+    694
+   ],
+   "retrieved": [
+    207,
+    694,
+    181,
+    231,
+    4484,
+    182,
+    21846,
+    21847,
+    9862,
+    14115
+   ],
+   "retrieved_docs": [
+    "10485",
+    "12163",
+    "10485",
+    "10485",
+    "12959",
+    "10485",
+    "13137",
+    "13137",
+    "13016",
+    "13066"
+   ],
+   "rank": 2,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p015",
+   "split": "paraphrase",
+   "question": "How much warning must the administrator of a financial benchmark give before changing how it is calculated?",
+   "doc_id": "12581",
+   "answer": "at least 15 days",
+   "gold_chunks": [
+    761,
+    773,
+    774
+   ],
+   "retrieved": [
+    750,
+    28377,
+    27089,
+    530,
+    753,
+    844,
+    28386,
+    28371,
+    28372,
+    28387
+   ],
+   "retrieved_docs": [
+    "12581",
+    "13552",
+    "13214",
+    "12108",
+    "12581",
+    "12592",
+    "13552",
+    "13552",
+    "13552",
+    "13552"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p016",
+   "split": "paraphrase",
+   "question": "When the internal ombudsman is away, how long can the deputy cover the role?",
+   "doc_id": "12586",
+   "answer": "15 working days",
+   "gold_chunks": [
+    804,
+    805
+   ],
+   "retrieved": [
+    811,
+    810,
+    805,
+    806,
+    804,
+    803,
+    807,
+    27268,
+    27306,
+    27157
+   ],
+   "retrieved_docs": [
+    "12586",
+    "12586",
+    "12586",
+    "12586",
+    "12586",
+    "12586",
+    "12586",
+    "13274",
+    "13275",
+    "13271"
+   ],
+   "rank": 3,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p017",
+   "split": "paraphrase",
+   "question": "How much of a commercial paper or bond issue can retail individuals subscribe to?",
+   "doc_id": "12592",
+   "answer": "25 per cent of the total amount issued",
+   "gold_chunks": [
+    851
+   ],
+   "retrieved": [
+    2342,
+    18983,
+    23615,
+    1860,
+    4473,
+    21019,
+    26050,
+    4107,
+    6267,
+    27777
+   ],
+   "retrieved_docs": [
+    "12938",
+    "13115",
+    "13147",
+    "12931",
+    "12959",
+    "13127",
+    "13159",
+    "12956",
+    "12981",
+    "13399"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p018",
+   "split": "paraphrase",
+   "question": "What is the lowest credit rating at which a company may issue commercial paper or bonds?",
+   "doc_id": "12592",
+   "answer": "A3",
+   "gold_chunks": [
+    854
+   ],
+   "retrieved": [
+    929,
+    927,
+    6843,
+    10213,
+    20780,
+    25712,
+    20779,
+    25711,
+    23566,
+    23842
+   ],
+   "retrieved_docs": [
+    "12682",
+    "12682",
+    "12983",
+    "13021",
+    "13127",
+    "13159",
+    "13127",
+    "13159",
+    "13147",
+    "13148"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p019",
+   "split": "paraphrase",
+   "question": "What is the largest combined margin transfer threshold two counterparties may agree?",
+   "doc_id": "12682",
+   "answer": "\u20b94.5 crore",
+   "gold_chunks": [
+    918,
+    919
+   ],
+   "retrieved": [
+    918,
+    7249,
+    21090,
+    26154,
+    21812,
+    919,
+    917,
+    7248,
+    5190,
+    21091
+   ],
+   "retrieved_docs": [
+    "12682",
+    "12983",
+    "13127",
+    "13159",
+    "13137",
+    "12682",
+    "12682",
+    "12983",
+    "12970",
+    "13127"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p020",
+   "split": "paraphrase",
+   "question": "Within the farm lending target, what share is set aside for farmers who are not companies?",
+   "doc_id": "12799",
+   "answer": "14 percent",
+   "gold_chunks": [
+    997,
+    998,
+    999
+   ],
+   "retrieved": [
+    413,
+    1003,
+    1009,
+    428,
+    18725,
+    23334,
+    14316,
+    5500,
+    423,
+    14317
+   ],
+   "retrieved_docs": [
+    "11959",
+    "12799",
+    "12799",
+    "11959",
+    "13114",
+    "13146",
+    "13069",
+    "12973",
+    "11959",
+    "13069"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p021",
+   "split": "paraphrase",
+   "question": "How much notice must a firm give the central bank before it starts a new payments aggregation business?",
+   "doc_id": "12896",
+   "answer": "at least 30 days",
+   "gold_chunks": [
+    1137
+   ],
+   "retrieved": [
+    21693,
+    26888,
+    21702,
+    7058,
+    20901,
+    25931,
+    29291,
+    31789,
+    11588,
+    26887
+   ],
+   "retrieved_docs": [
+    "13135",
+    "13168",
+    "13135",
+    "12983",
+    "13127",
+    "13159",
+    "13601",
+    "13644",
+    "13039",
+    "13168"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p022",
+   "split": "paraphrase",
+   "question": "By the end of its third year, what capital must a payments aggregator reach?",
+   "doc_id": "12896",
+   "answer": "\u20b925 crore",
+   "gold_chunks": [
+    1138
+   ],
+   "retrieved": [
+    25936,
+    7063,
+    20906,
+    880,
+    611,
+    17065,
+    5183,
+    2671,
+    17507,
+    22091
+   ],
+   "retrieved_docs": [
+    "13159",
+    "12983",
+    "13127",
+    "12616",
+    "12156",
+    "13097",
+    "12970",
+    "12940",
+    "13106",
+    "13138"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p023",
+   "split": "paraphrase",
+   "question": "What is the most a credit bureau may charge a lender for joining it?",
+   "doc_id": "12926",
+   "answer": "\u20b910,000",
+   "gold_chunks": [
+    1328
+   ],
+   "retrieved": [
+    21853,
+    16936,
+    6662,
+    17006,
+    20811,
+    24672,
+    32013,
+    6874,
+    2259,
+    3889
+   ],
+   "retrieved_docs": [
+    "13137",
+    "13097",
+    "12983",
+    "13097",
+    "13127",
+    "13156",
+    "13723",
+    "12983",
+    "12938",
+    "12953"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p024",
+   "split": "paraphrase",
+   "question": "At what size does a cash transaction by a walk-in customer at a bad-loan buyer trigger checks?",
+   "doc_id": "12927",
+   "answer": "\u20b950,000",
+   "gold_chunks": [
+    1441,
+    1466,
+    1467
+   ],
+   "retrieved": [
+    1466,
+    4960,
+    7742,
+    9592,
+    11945,
+    18235,
+    3073,
+    7892,
+    9748,
+    12101
+   ],
+   "retrieved_docs": [
+    "12927",
+    "12969",
+    "12988",
+    "13014",
+    "13040",
+    "13109",
+    "12943",
+    "12988",
+    "13014",
+    "13040"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p025",
+   "split": "paraphrase",
+   "question": "How recent must a scanned identity document be for offline verification?",
+   "doc_id": "12927",
+   "answer": "three working days",
+   "gold_chunks": [
+    1496,
+    1497
+   ],
+   "retrieved": [
+    7749,
+    7748,
+    1474,
+    2954,
+    4998,
+    7750,
+    9600,
+    11953,
+    13824,
+    16103
+   ],
+   "retrieved_docs": [
+    "12988",
+    "12988",
+    "12927",
+    "12943",
+    "12969",
+    "12988",
+    "13014",
+    "13040",
+    "13064",
+    "13090"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p026",
+   "split": "paraphrase",
+   "question": "Above what loan size does borrowing by members of a self-help group get reported to credit bureaus?",
+   "doc_id": "12929",
+   "answer": "\u20b91,00,000",
+   "gold_chunks": [
+    1614
+   ],
+   "retrieved": [
+    1348,
+    1611,
+    4017,
+    6117,
+    8459,
+    10546,
+    12753,
+    19740,
+    24500,
+    1614
+   ],
+   "retrieved_docs": [
+    "12926",
+    "12929",
+    "12955",
+    "12980",
+    "13000",
+    "13026",
+    "13051",
+    "13122",
+    "13154",
+    "12929"
+   ],
+   "rank": 10,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p027",
+   "split": "paraphrase",
+   "question": "How long does a bad-loan buyer get to draft a plan for recovering what it has bought?",
+   "doc_id": "12930",
+   "answer": "six months",
+   "gold_chunks": [
+    1674,
+    1675,
+    1681,
+    1730,
+    1731
+   ],
+   "retrieved": [
+    6950,
+    6822,
+    25691,
+    25821,
+    6824,
+    25693,
+    20363,
+    25168,
+    6986,
+    25858
+   ],
+   "retrieved_docs": [
+    "12983",
+    "12983",
+    "13159",
+    "13159",
+    "12983",
+    "13159",
+    "13126",
+    "13158",
+    "12983",
+    "13159"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p028",
+   "split": "paraphrase",
+   "question": "How much capital must a company hold before it may start buying bad loans?",
+   "doc_id": "12930",
+   "answer": "\u20b9300 crore",
+   "gold_chunks": [
+    1682,
+    1683
+   ],
+   "retrieved": [
+    2419,
+    4313,
+    21022,
+    26053,
+    7179,
+    10488,
+    4648,
+    24318,
+    6047,
+    19568
+   ],
+   "retrieved_docs": [
+    "12939",
+    "12958",
+    "13127",
+    "13159",
+    "12983",
+    "13025",
+    "12961",
+    "13152",
+    "12978",
+    "13120"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p029",
+   "split": "paraphrase",
+   "question": "What is the smallest ticket an individual investor may take in a private bond placement by a bad-loan buyer?",
+   "doc_id": "12931",
+   "answer": "\u20b920,000",
+   "gold_chunks": [
+    1828,
+    1829
+   ],
+   "retrieved": [
+    1828,
+    3962,
+    1832,
+    1829,
+    1831,
+    20516,
+    5627,
+    958,
+    3659,
+    5764
+   ],
+   "retrieved_docs": [
+    "12931",
+    "12954",
+    "12931",
+    "12931",
+    "12931",
+    "13127",
+    "12975",
+    "12784",
+    "12951",
+    "12976"
+   ],
+   "rank": 1,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p030",
+   "split": "paraphrase",
+   "question": "How many investors may a firm sell such bonds to in one year when each ticket is under a crore?",
+   "doc_id": "12931",
+   "answer": "200 subscribers",
+   "gold_chunks": [
+    1829
+   ],
+   "retrieved": [
+    31401,
+    7982,
+    28657,
+    29795,
+    30808,
+    29465,
+    30264,
+    28389,
+    16428,
+    23449
+   ],
+   "retrieved_docs": [
+    "13639",
+    "12990",
+    "13588",
+    "13612",
+    "13630",
+    "13605",
+    "13621",
+    "13552",
+    "13093",
+    "13147"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p031",
+   "split": "paraphrase",
+   "question": "How much of a holding company's equity must the founding family own?",
+   "doc_id": "12932",
+   "answer": "51 per cent",
+   "gold_chunks": [
+    1876,
+    1877,
+    1879,
+    1880
+   ],
+   "retrieved": [
+    6550,
+    1906,
+    24902,
+    26864,
+    24901,
+    24318,
+    19568,
+    14718,
+    20410,
+    4309
+   ],
+   "retrieved_docs": [
+    "12983",
+    "12932",
+    "13156",
+    "13168",
+    "13156",
+    "13152",
+    "13120",
+    "13074",
+    "13127",
+    "12958"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p032",
+   "split": "paraphrase",
+   "question": "How many of a holding company's board members must be free of any link to the founders?",
+   "doc_id": "12932",
+   "answer": "50 per cent",
+   "gold_chunks": [
+    1880,
+    1881,
+    1886
+   ],
+   "retrieved": [
+    27010,
+    1765,
+    4658,
+    1505,
+    2988,
+    5030,
+    7789,
+    9638,
+    13862,
+    16141
+   ],
+   "retrieved_docs": [
+    "13204",
+    "12930",
+    "12961",
+    "12927",
+    "12943",
+    "12969",
+    "12988",
+    "13014",
+    "13064",
+    "13090"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p033",
+   "split": "paraphrase",
+   "question": "How much of a microfinance lender's balance sheet must be microfinance loans?",
+   "doc_id": "12933",
+   "answer": "60 percent",
+   "gold_chunks": [
+    1921,
+    1922,
+    1925
+   ],
+   "retrieved": [
+    4255,
+    4265,
+    14996,
+    20007,
+    10340,
+    4256,
+    24772,
+    1947,
+    12986,
+    23922
+   ],
+   "retrieved_docs": [
+    "12957",
+    "12957",
+    "13078",
+    "13124",
+    "13022",
+    "12957",
+    "13156",
+    "12933",
+    "13053",
+    "13149"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p034",
+   "split": "paraphrase",
+   "question": "What capital buffer must a microfinance lender keep against its risk weighted loans?",
+   "doc_id": "12933",
+   "answer": "15 per cent",
+   "gold_chunks": [
+    1929
+   ],
+   "retrieved": [
+    6526,
+    13117,
+    20611,
+    27725,
+    26112,
+    27724,
+    6824,
+    25693,
+    27723,
+    26130
+   ],
+   "retrieved_docs": [
+    "12983",
+    "13055",
+    "13127",
+    "13399",
+    "13159",
+    "13399",
+    "12983",
+    "13159",
+    "13399",
+    "13159"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p035",
+   "split": "paraphrase",
+   "question": "How much capital does a peer to peer lending platform need to register?",
+   "doc_id": "12934",
+   "answer": "rupees two crore",
+   "gold_chunks": [
+    1962,
+    1963
+   ],
+   "retrieved": [
+    1959,
+    4735,
+    1953,
+    1958,
+    1952,
+    1964,
+    1962,
+    1965,
+    4736,
+    4230
+   ],
+   "retrieved_docs": [
+    "12934",
+    "12965",
+    "12934",
+    "12934",
+    "12934",
+    "12934",
+    "12934",
+    "12934",
+    "12965",
+    "12957"
+   ],
+   "rank": 7,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p036",
+   "split": "paraphrase",
+   "question": "What is the most one person may lend across all peer to peer platforms put together?",
+   "doc_id": "12934",
+   "answer": "\u20b950,00,000",
+   "gold_chunks": [
+    1973,
+    1974
+   ],
+   "retrieved": [
+    1958,
+    1959,
+    4735,
+    1953,
+    1952,
+    1968,
+    2004,
+    3084,
+    3107,
+    1962
+   ],
+   "retrieved_docs": [
+    "12934",
+    "12934",
+    "12965",
+    "12934",
+    "12934",
+    "12934",
+    "12934",
+    "12944",
+    "12945",
+    "12934"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p037",
+   "split": "paraphrase",
+   "question": "How much capital must a company hold to start guaranteeing home loans?",
+   "doc_id": "12935",
+   "answer": "\u20b9100 crore",
+   "gold_chunks": [
+    2034,
+    2043,
+    2044
+   ],
+   "retrieved": [
+    2089,
+    21022,
+    26053,
+    7179,
+    2481,
+    10488,
+    4648,
+    24318,
+    6047,
+    19568
+   ],
+   "retrieved_docs": [
+    "12935",
+    "13127",
+    "13159",
+    "12983",
+    "12939",
+    "13025",
+    "12961",
+    "13152",
+    "12978",
+    "13120"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p038",
+   "split": "paraphrase",
+   "question": "What core capital ratio must a mortgage guarantee company keep?",
+   "doc_id": "12935",
+   "answer": "six per cent",
+   "gold_chunks": [
+    2044
+   ],
+   "retrieved": [
+    3469,
+    2021,
+    2087,
+    3084,
+    2020,
+    3107,
+    4402,
+    2804,
+    27252,
+    2447
+   ],
+   "retrieved_docs": [
+    "12948",
+    "12935",
+    "12935",
+    "12944",
+    "12935",
+    "12945",
+    "12959",
+    "12942",
+    "13274",
+    "12939"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p039",
+   "split": "paraphrase",
+   "question": "How long does the central bank's provisional clearance stay valid?",
+   "doc_id": "12936",
+   "answer": "twelve months",
+   "gold_chunks": [
+    2114
+   ],
+   "retrieved": [
+    2422,
+    26933,
+    21240,
+    9094,
+    4189,
+    553,
+    26405,
+    4346,
+    25792,
+    31385
+   ],
+   "retrieved_docs": [
+    "12939",
+    "13202",
+    "13128",
+    "13011",
+    "12957",
+    "12156",
+    "13161",
+    "12958",
+    "13159",
+    "13639"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p040",
+   "split": "paraphrase",
+   "question": "How often must an outside certified auditor review a firm's computer systems?",
+   "doc_id": "12936",
+   "answer": "at least once in two years",
+   "gold_chunks": [
+    2128
+   ],
+   "retrieved": [
+    31403,
+    29278,
+    30266,
+    30265,
+    29467,
+    30810,
+    29796,
+    28658,
+    29279,
+    29280
+   ],
+   "retrieved_docs": [
+    "13639",
+    "13601",
+    "13621",
+    "13621",
+    "13605",
+    "13630",
+    "13612",
+    "13588",
+    "13601",
+    "13601"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p041",
+   "split": "paraphrase",
+   "question": "How large must a group's assets be for its holding company to be treated as a core investment company?",
+   "doc_id": "12937",
+   "answer": "not less than \u20b9100 crore",
+   "gold_chunks": [
+    2166,
+    2167
+   ],
+   "retrieved": [
+    4728,
+    24897,
+    21638,
+    2166,
+    1906,
+    4742,
+    15549,
+    21569,
+    27252,
+    17357
+   ],
+   "retrieved_docs": [
+    "12965",
+    "13156",
+    "13135",
+    "12937",
+    "12932",
+    "12965",
+    "13086",
+    "13134",
+    "13274",
+    "13104"
+   ],
+   "rank": 4,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p042",
+   "split": "paraphrase",
+   "question": "What is the smallest add-on a bank must apply when measuring the risk of a long dated interest rate contract?",
+   "doc_id": "12938",
+   "answer": "1.0 per cent",
+   "gold_chunks": [
+    2251,
+    2252,
+    2313
+   ],
+   "retrieved": [
+    31900,
+    12492,
+    6894,
+    21842,
+    4479,
+    4480,
+    20645,
+    25537,
+    2251,
+    21970
+   ],
+   "retrieved_docs": [
+    "13705",
+    "13045",
+    "12983",
+    "13137",
+    "12959",
+    "12959",
+    "13127",
+    "13159",
+    "12938",
+    "13137"
+   ],
+   "rank": 9,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p043",
+   "split": "paraphrase",
+   "question": "How much of a home financier's assets must be home loans to individuals?",
+   "doc_id": "12939",
+   "answer": "50%",
+   "gold_chunks": [
+    2424
+   ],
+   "retrieved": [
+    11640,
+    7453,
+    17723,
+    22310,
+    26803,
+    15866,
+    8647,
+    26643,
+    7452,
+    11639
+   ],
+   "retrieved_docs": [
+    "13039",
+    "12987",
+    "13108",
+    "13140",
+    "13167",
+    "13089",
+    "13002",
+    "13164",
+    "12987",
+    "13039"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p044",
+   "split": "paraphrase",
+   "question": "What share of an undisbursed home loan counts as an exposure for a home financier?",
+   "doc_id": "12939",
+   "answer": "50 per cent",
+   "gold_chunks": [
+    2424,
+    2451,
+    2452
+   ],
+   "retrieved": [
+    11640,
+    7453,
+    17723,
+    22310,
+    15866,
+    26803,
+    7452,
+    11639,
+    17722,
+    22309
+   ],
+   "retrieved_docs": [
+    "13039",
+    "12987",
+    "13108",
+    "13140",
+    "13089",
+    "13167",
+    "12987",
+    "13039",
+    "13108",
+    "13140"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p045",
+   "split": "paraphrase",
+   "question": "How quickly must a lender respond when a borrower asks to move the loan to another lender?",
+   "doc_id": "12942",
+   "answer": "21 days",
+   "gold_chunks": [
+    2818
+   ],
+   "retrieved": [
+    8563,
+    12915,
+    4182,
+    13703,
+    739,
+    2834,
+    4917,
+    9477,
+    11826,
+    743
+   ],
+   "retrieved_docs": [
+    "13002",
+    "13053",
+    "12957",
+    "13063",
+    "12580",
+    "12942",
+    "12968",
+    "13013",
+    "13039",
+    "12580"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p046",
+   "split": "paraphrase",
+   "question": "At what amount does a walk-in customer's transaction require extra checks?",
+   "doc_id": "12943",
+   "answer": "\u20b950,000",
+   "gold_chunks": [
+    2916,
+    2946,
+    2947,
+    2982,
+    2983,
+    3058,
+    3059,
+    3063,
+    3072,
+    3073,
+    3074
+   ],
+   "retrieved": [
+    1466,
+    7742,
+    9592,
+    11945,
+    4961,
+    2947,
+    13817,
+    16096,
+    18079,
+    22668
+   ],
+   "retrieved_docs": [
+    "12927",
+    "12988",
+    "13014",
+    "13040",
+    "12969",
+    "12943",
+    "13064",
+    "13090",
+    "13109",
+    "13141"
+   ],
+   "rank": 6,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p047",
+   "split": "paraphrase",
+   "question": "What capital ratio must a standalone government securities dealer hold in every quarter before paying a dividend?",
+   "doc_id": "12944",
+   "answer": "20 per cent",
+   "gold_chunks": [
+    3088,
+    3089,
+    3096
+   ],
+   "retrieved": [
+    10253,
+    171,
+    25200,
+    132,
+    6370,
+    2224,
+    3085,
+    42,
+    3095,
+    4738
+   ],
+   "retrieved_docs": [
+    "13021",
+    "10485",
+    "13159",
+    "10476",
+    "12983",
+    "12938",
+    "12944",
+    "10476",
+    "12944",
+    "12965"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p048",
+   "split": "paraphrase",
+   "question": "How long may a lender wait before it must book a rise in credit risk on an overdue loan?",
+   "doc_id": "12945",
+   "answer": "60 days",
+   "gold_chunks": [
+    3119,
+    3120
+   ],
+   "retrieved": [
+    24262,
+    6846,
+    12417,
+    14464,
+    19137,
+    23772,
+    14301,
+    18709,
+    23318,
+    31881
+   ],
+   "retrieved_docs": [
+    "13152",
+    "12983",
+    "13044",
+    "13071",
+    "13116",
+    "13148",
+    "13069",
+    "13114",
+    "13146",
+    "13705"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p049",
+   "split": "paraphrase",
+   "question": "Which set of rules applies to a smaller non-bank lender resolving bad loans?",
+   "doc_id": "12947",
+   "answer": "Part B",
+   "gold_chunks": [
+    3284,
+    3293,
+    3418,
+    3419
+   ],
+   "retrieved": [
+    11151,
+    6973,
+    25845,
+    24307,
+    6847,
+    27592,
+    32561,
+    1375,
+    2324,
+    4031
+   ],
+   "retrieved_docs": [
+    "13030",
+    "12983",
+    "13159",
+    "13152",
+    "12983",
+    "13362",
+    "13808",
+    "12926",
+    "12938",
+    "12955"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p050",
+   "split": "paraphrase",
+   "question": "After how long does unpaid interest turn a loan bad?",
+   "doc_id": "12948",
+   "answer": "more than 180 days",
+   "gold_chunks": [
+    3506,
+    3507,
+    3508,
+    3509
+   ],
+   "retrieved": [
+    2833,
+    13703,
+    4916,
+    9476,
+    11825,
+    17930,
+    22517,
+    5489,
+    2459,
+    3450
+   ],
+   "retrieved_docs": [
+    "12942",
+    "13063",
+    "12968",
+    "13013",
+    "13039",
+    "13108",
+    "13140",
+    "12973",
+    "12939",
+    "12947"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p051",
+   "split": "paraphrase",
+   "question": "At what yearly rate is a seized asset's value written down?",
+   "doc_id": "12948",
+   "answer": "20 percent per annum",
+   "gold_chunks": [
+    3492
+   ],
+   "retrieved": [
+    25341,
+    6486,
+    27932,
+    26167,
+    6490,
+    25345,
+    10118,
+    3671,
+    21826,
+    25351
+   ],
+   "retrieved_docs": [
+    "13159",
+    "12983",
+    "13400",
+    "13159",
+    "12983",
+    "13159",
+    "13019",
+    "12951",
+    "13137",
+    "13159"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p052",
+   "split": "paraphrase",
+   "question": "How small must a lender be to escape the liquidity rules?",
+   "doc_id": "12949",
+   "answer": "\u20b9100 crore",
+   "gold_chunks": [
+    3535
+   ],
+   "retrieved": [
+    21279,
+    21281,
+    21280,
+    18798,
+    21278,
+    19911,
+    19321,
+    735,
+    12618,
+    20699
+   ],
+   "retrieved_docs": [
+    "13128",
+    "13128",
+    "13128",
+    "13115",
+    "13128",
+    "13124",
+    "13118",
+    "12580",
+    "13048",
+    "13127"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p053",
+   "split": "paraphrase",
+   "question": "What value is put on shares of a company whose accounts have not been available for two years?",
+   "doc_id": "12950",
+   "answer": "\u20b91",
+   "gold_chunks": [
+    3604
+   ],
+   "retrieved": [
+    2075,
+    14532,
+    19203,
+    23840,
+    3604,
+    2465,
+    8230,
+    6304,
+    3417,
+    24901
+   ],
+   "retrieved_docs": [
+    "12935",
+    "13071",
+    "13116",
+    "13148",
+    "12950",
+    "12939",
+    "12995",
+    "12981",
+    "12947",
+    "13156"
+   ],
+   "rank": 5,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p054",
+   "split": "paraphrase",
+   "question": "What share of a securitised pool of home loans must the seller keep?",
+   "doc_id": "12951",
+   "answer": "5 per cent",
+   "gold_chunks": [
+    3648,
+    3649,
+    3650,
+    3706,
+    3724
+   ],
+   "retrieved": [
+    6760,
+    25632,
+    7130,
+    23973,
+    3647,
+    5752,
+    19335,
+    4525,
+    20729,
+    20975
+   ],
+   "retrieved_docs": [
+    "12983",
+    "13159",
+    "12983",
+    "13150",
+    "12951",
+    "12976",
+    "13118",
+    "12959",
+    "13127",
+    "13127"
+   ],
+   "rank": null,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p055",
+   "split": "paraphrase",
+   "question": "How long can a new credit card sit unused before the issuer must ask the customer to confirm they want it?",
+   "doc_id": "13155",
+   "answer": "30 days",
+   "gold_chunks": [
+    24578,
+    24592,
+    24593,
+    24603,
+    24604,
+    24614,
+    24637,
+    24642
+   ],
+   "retrieved": [
+    14911,
+    16680,
+    4101,
+    12834,
+    19822,
+    24581,
+    10668,
+    12871,
+    19859,
+    24617
+   ],
+   "retrieved_docs": [
+    "13077",
+    "13095",
+    "12956",
+    "13052",
+    "13123",
+    "13155",
+    "13027",
+    "13052",
+    "13123",
+    "13155"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p056",
+   "split": "paraphrase",
+   "question": "By how much may the sources and uses of funds in a bank's fortnightly return differ before an explanation is required?",
+   "doc_id": "13160",
+   "answer": "20 percent",
+   "gold_chunks": [
+    26340,
+    26341
+   ],
+   "retrieved": [
+    15322,
+    17115,
+    21261,
+    26340,
+    13201,
+    8891,
+    11289,
+    88,
+    90,
+    15324
+   ],
+   "retrieved_docs": [
+    "13081",
+    "13098",
+    "13128",
+    "13160",
+    "13056",
+    "13005",
+    "13031",
+    "10476",
+    "10476",
+    "13081"
+   ],
+   "rank": 4,
+   "doc_hit_at_5": true,
+   "zero_result": false
+  },
+  {
+   "id": "p057",
+   "split": "paraphrase",
+   "question": "How much time must a co-operative bank give a person before branding them a fraud?",
+   "doc_id": "13614",
+   "answer": "not less than 21 days",
+   "gold_chunks": [
+    29865
+   ],
+   "retrieved": [
+    8532,
+    8531,
+    10677,
+    4144,
+    16675,
+    10608,
+    13226,
+    8550,
+    10696,
+    8534
+   ],
+   "retrieved_docs": [
+    "13001",
+    "13001",
+    "13027",
+    "12956",
+    "13095",
+    "13027",
+    "13057",
+    "13001",
+    "13027",
+    "13001"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p058",
+   "split": "paraphrase",
+   "question": "How soon after spotting a fraud must a co-operative bank report it to the central bank?",
+   "doc_id": "13614",
+   "answer": "not later than 14 days",
+   "gold_chunks": [
+    29890
+   ],
+   "retrieved": [
+    29054,
+    30382,
+    31546,
+    6466,
+    29603,
+    30947,
+    8795,
+    31542,
+    32555,
+    25261
+   ],
+   "retrieved_docs": [
+    "13596",
+    "13623",
+    "13641",
+    "12983",
+    "13607",
+    "13632",
+    "13004",
+    "13641",
+    "13808",
+    "13159"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p059",
+   "split": "paraphrase",
+   "question": "Above what balance may a bank pay different rates to different savings account holders?",
+   "doc_id": "13125",
+   "answer": "\u20b91 lakh",
+   "gold_chunks": [
+    20306
+   ],
+   "retrieved": [
+    9346,
+    7496,
+    22360,
+    16709,
+    11684,
+    17771,
+    10647,
+    12850,
+    19837,
+    24596
+   ],
+   "retrieved_docs": [
+    "13013",
+    "12987",
+    "13140",
+    "13096",
+    "13039",
+    "13108",
+    "13027",
+    "13052",
+    "13123",
+    "13155"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  },
+  {
+   "id": "p060",
+   "split": "paraphrase",
+   "question": "At what stake in the share capital does a person count as a major shareholder of a small finance bank?",
+   "doc_id": "13121",
+   "answer": "10 per cent or more",
+   "gold_chunks": [
+    19627,
+    19652
+   ],
+   "retrieved": [
+    15570,
+    17378,
+    21590,
+    26761,
+    10442,
+    21653,
+    10441,
+    3944,
+    21655,
+    15572
+   ],
+   "retrieved_docs": [
+    "13086",
+    "13104",
+    "13134",
+    "13166",
+    "13025",
+    "13135",
+    "13025",
+    "12954",
+    "13135",
+    "13086"
+   ],
+   "rank": null,
+   "doc_hit_at_5": false,
+   "zero_result": false
+  }
+ ]
+}
