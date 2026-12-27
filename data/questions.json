@@ -1,0 +1,1090 @@
+{
+ "verified_at": "2026-12-27T22:50:20+0530",
+ "count": 120,
+ "splits": {
+  "lexical": 60,
+  "paraphrase": 60
+ },
+ "questions": [
+  {
+   "id": "q001",
+   "split": "lexical",
+   "doc_id": "10476",
+   "question": "What minimum net owned funds does an applicant need to undertake core activities as a primary dealer?",
+   "answer": "Rs.150 crore",
+   "doc_title": "Master Direction \u2013 Operational Guidelines for Primary Dealers",
+   "verified": true
+  },
+  {
+   "id": "q002",
+   "split": "lexical",
+   "doc_id": "10476",
+   "question": "For primary dealer authorisation, what share of an applicant's total turnover must come from G-Sec business in the preceding year?",
+   "answer": "15 per cent of its total turnover",
+   "doc_title": "Master Direction \u2013 Operational Guidelines for Primary Dealers",
+   "verified": true
+  },
+  {
+   "id": "q003",
+   "split": "lexical",
+   "doc_id": "10485",
+   "question": "How long must authorised dealers keep documents obtained from users for foreign exchange transactions?",
+   "answer": "not less than two years",
+   "doc_title": "Master Direction - Risk Management and Inter-Bank Dealings",
+   "verified": true
+  },
+  {
+   "id": "q004",
+   "split": "lexical",
+   "doc_id": "11037",
+   "question": "Where a crop loss is between 33% and 50%, what is the maximum repayment period allowed, including the moratorium?",
+   "answer": "up to 2 years",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Relief Measures by banks in areas affected by Natural Calamities) Directions 2017",
+   "verified": true
+  },
+  {
+   "id": "q005",
+   "split": "lexical",
+   "doc_id": "11037",
+   "question": "If the crop loss is 50% or more, what is the maximum period by which repayment may be extended?",
+   "answer": "5 years",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Relief Measures by banks in areas affected by Natural Calamities) Directions 2017",
+   "verified": true
+  },
+  {
+   "id": "q006",
+   "split": "lexical",
+   "doc_id": "11060",
+   "question": "What is the investment ceiling in plant and machinery for an enterprise to be classified as a medium enterprise?",
+   "answer": "\u20b9125 crore",
+   "doc_title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector",
+   "verified": true
+  },
+  {
+   "id": "q007",
+   "split": "lexical",
+   "doc_id": "11060",
+   "question": "Up to what loan amount are banks barred from accepting collateral security from MSE units?",
+   "answer": "\u20b920 lakh",
+   "doc_title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector",
+   "verified": true
+  },
+  {
+   "id": "q008",
+   "split": "lexical",
+   "doc_id": "11959",
+   "question": "Up to what share of ANBC is lending to medium enterprises, social infrastructure and renewable energy counted for priority sector achievement?",
+   "answer": "15 per cent of ANBC",
+   "doc_title": "Master Directions \u2013 Priority Sector Lending (PSL) \u2013 Targets and Classification dated September 04, 2020",
+   "verified": true
+  },
+  {
+   "id": "q009",
+   "split": "lexical",
+   "doc_id": "11959",
+   "question": "What priority sector target is prescribed for small and marginal farmers?",
+   "answer": "10 percent",
+   "doc_title": "Master Directions \u2013 Priority Sector Lending (PSL) \u2013 Targets and Classification dated September 04, 2020",
+   "verified": true
+  },
+  {
+   "id": "q010",
+   "split": "lexical",
+   "doc_id": "12061",
+   "question": "Over what period does borrowing or lending count as term money?",
+   "answer": "exceeding 14 days and up to one year",
+   "doc_title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "q011",
+   "split": "lexical",
+   "doc_id": "12061",
+   "question": "For small finance banks, what is the prudential limit on call and notice money on any single day, as a share of capital funds?",
+   "answer": "125% of capital funds on any given day",
+   "doc_title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "q012",
+   "split": "lexical",
+   "doc_id": "12156",
+   "question": "What minimum positive net worth must a non-bank entity have when applying for authorisation under the Payment and Settlement Systems Act?",
+   "answer": "Rs.5 crore",
+   "doc_title": "Master Directions on Prepaid Payment Instruments (PPIs",
+   "verified": true
+  },
+  {
+   "id": "q013",
+   "split": "lexical",
+   "doc_id": "12156",
+   "question": "By when must a newly authorised payment system operator reach a net worth of Rs.15 crore?",
+   "answer": "end of the third financial year",
+   "doc_title": "Master Directions on Prepaid Payment Instruments (PPIs",
+   "verified": true
+  },
+  {
+   "id": "q014",
+   "split": "lexical",
+   "doc_id": "12163",
+   "question": "Up to what tenor are plain vanilla foreign exchange forwards and European options exempt from mandatory product due diligence?",
+   "answer": "13 months",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Market-makers in OTC Derivatives) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "q015",
+   "split": "lexical",
+   "doc_id": "12581",
+   "question": "How much advance notice must a financial benchmark administrator give before a change of methodology takes effect?",
+   "answer": "at least 15 days",
+   "doc_title": "Reserve Bank of India (Financial Benchmark Administrators) Directions, 2023",
+   "verified": true
+  },
+  {
+   "id": "q016",
+   "split": "lexical",
+   "doc_id": "12586",
+   "question": "For how long may a deputy internal ombudsman act in the internal ombudsman's temporary absence?",
+   "answer": "15 working days",
+   "doc_title": "Master Direction - Reserve Bank of India (Internal Ombudsman for Regulated Entities) Directions, 2023",
+   "verified": true
+  },
+  {
+   "id": "q017",
+   "split": "lexical",
+   "doc_id": "12592",
+   "question": "What is the ceiling on total subscription by all individuals in a primary issuance of commercial paper or NCDs?",
+   "answer": "25 per cent of the total amount issued",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "q018",
+   "split": "lexical",
+   "doc_id": "12592",
+   "question": "What minimum credit rating is required for the issuance of commercial paper and NCDs?",
+   "answer": "A3",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "q019",
+   "split": "lexical",
+   "doc_id": "12682",
+   "question": "What is the maximum combined minimum transfer amount that covered entities may apply for variation margin and initial margin?",
+   "answer": "\u20b94.5 crore",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Margining for Non-Centrally Cleared OTC Derivatives) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "q020",
+   "split": "lexical",
+   "doc_id": "12799",
+   "question": "Within the agriculture priority sector target, what share is prescribed for non-corporate farmers?",
+   "answer": "14 percent",
+   "doc_title": "Master Directions - Reserve Bank of India (Priority Sector Lending \u2013 Targets and Classification) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q021",
+   "split": "lexical",
+   "doc_id": "12896",
+   "question": "How many days before commencing a new payment aggregator business must an entity intimate the Reserve Bank?",
+   "answer": "at least 30 days",
+   "doc_title": "Master Direction on Regulation of Payment Aggregator (PA",
+   "verified": true
+  },
+  {
+   "id": "q022",
+   "split": "lexical",
+   "doc_id": "12896",
+   "question": "What net worth must a payment aggregator attain by the end of the third financial year after grant of authorisation?",
+   "answer": "\u20b925 crore",
+   "doc_title": "Master Direction on Regulation of Payment Aggregator (PA",
+   "verified": true
+  },
+  {
+   "id": "q023",
+   "split": "lexical",
+   "doc_id": "12926",
+   "question": "What is the maximum one-time membership fee a credit information company may charge credit institutions?",
+   "answer": "\u20b910,000",
+   "doc_title": "Reserve Bank of India (Credit Information Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q024",
+   "split": "lexical",
+   "doc_id": "12927",
+   "question": "At what transaction amount do the specified checks apply to a walk-in customer of an asset reconstruction company?",
+   "answer": "\u20b950,000",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q025",
+   "split": "lexical",
+   "doc_id": "12927",
+   "question": "How old may an Aadhaar XML file or secure QR code be at the time of offline verification?",
+   "answer": "three working days",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q026",
+   "split": "lexical",
+   "doc_id": "12929",
+   "question": "Above what loan amount are self help group members' credit information reported?",
+   "answer": "\u20b91,00,000",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Credit Information Reporting) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q027",
+   "split": "lexical",
+   "doc_id": "12930",
+   "question": "What is the planning period allowed to an asset reconstruction company for formulating a plan to realise acquired financial assets?",
+   "answer": "six months",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q028",
+   "split": "lexical",
+   "doc_id": "12930",
+   "question": "What minimum net owned fund must an asset reconstruction company have to commence securitisation or asset reconstruction business?",
+   "answer": "\u20b9300 crore",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q029",
+   "split": "lexical",
+   "doc_id": "12931",
+   "question": "What is the minimum subscription per investor for private placement of NCDs by an asset reconstruction company?",
+   "answer": "\u20b920,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Miscellaneous) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q030",
+   "split": "lexical",
+   "doc_id": "12931",
+   "question": "How many subscribers are permitted in a financial year for NCDs with a maximum subscription below one crore rupees?",
+   "answer": "200 subscribers",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Miscellaneous) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q031",
+   "split": "lexical",
+   "doc_id": "12932",
+   "question": "What minimum share of the total paid-up equity capital of a NOFHC must be owned by the promoter group?",
+   "answer": "51 per cent",
+   "doc_title": "Reserve Bank of India (Non-Operative Financial Holding Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q032",
+   "split": "lexical",
+   "doc_id": "12932",
+   "question": "What minimum share of the directors of a NOFHC must be totally independent of the promoter group?",
+   "answer": "50 per cent",
+   "doc_title": "Reserve Bank of India (Non-Operative Financial Holding Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q033",
+   "split": "lexical",
+   "doc_id": "12933",
+   "question": "What minimum share of total assets must an NBFC-MFI hold as qualifying assets?",
+   "answer": "60 percent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Microfinance Institution) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q034",
+   "split": "lexical",
+   "doc_id": "12933",
+   "question": "What capital adequacy ratio must an NBFC-MFI maintain on an ongoing basis?",
+   "answer": "15 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Microfinance Institution) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q035",
+   "split": "lexical",
+   "doc_id": "12934",
+   "question": "What net owned fund does a company need to be registered as an NBFC-P2P?",
+   "answer": "rupees two crore",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Peer to Peer Lending Platform) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q036",
+   "split": "lexical",
+   "doc_id": "12934",
+   "question": "What is the cap on a single lender's aggregate exposure to all borrowers across P2P platforms?",
+   "answer": "\u20b950,00,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Peer to Peer Lending Platform) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q037",
+   "split": "lexical",
+   "doc_id": "12935",
+   "question": "What minimum net owned fund must a mortgage guarantee company have at the time of commencement of business?",
+   "answer": "\u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Mortgage Guarantee Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q038",
+   "split": "lexical",
+   "doc_id": "12935",
+   "question": "What share of risk weighted assets must a mortgage guarantee company hold as Tier 1 capital?",
+   "answer": "six per cent",
+   "doc_title": "Reserve Bank of India (Mortgage Guarantee Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q039",
+   "split": "lexical",
+   "doc_id": "12936",
+   "question": "How long is an in-principle approval issued by the Reserve Bank valid?",
+   "answer": "twelve months",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies - Account Aggregator) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q040",
+   "split": "lexical",
+   "doc_id": "12936",
+   "question": "How often must an information system audit be conducted by CISA certified external auditors?",
+   "answer": "at least once in two years",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies - Account Aggregator) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q041",
+   "split": "lexical",
+   "doc_id": "12937",
+   "question": "What total asset threshold makes a core investment company a CIC?",
+   "answer": "not less than \u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Core Investment Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q042",
+   "split": "lexical",
+   "doc_id": "12938",
+   "question": "What floor applies to the credit conversion factor for interest rate contracts with residual maturity over one year?",
+   "answer": "1.0 per cent",
+   "doc_title": "Reserve Bank of India (Standalone Primary Dealers) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q043",
+   "split": "lexical",
+   "doc_id": "12939",
+   "question": "What minimum share of net assets must a housing finance company hold as housing finance for individuals?",
+   "answer": "50%",
+   "doc_title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q044",
+   "split": "lexical",
+   "doc_id": "12939",
+   "question": "What credit conversion factor applies to the undisbursed amount of housing loans for housing finance companies?",
+   "answer": "50 per cent",
+   "doc_title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q045",
+   "split": "lexical",
+   "doc_id": "12942",
+   "question": "Within how many days must an NBFC convey its objection, if any, to a borrower's request to transfer the borrowal account?",
+   "answer": "21 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "q046",
+   "split": "lexical",
+   "doc_id": "12943",
+   "question": "At what transaction amount do the specified checks apply to a walk-in customer?",
+   "answer": "\u20b950,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q047",
+   "split": "lexical",
+   "doc_id": "12944",
+   "question": "What minimum CRAR must a standalone primary dealer maintain in each of the four quarters of the year for which it proposes dividend?",
+   "answer": "20 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Prudential Norms on Declaration of Dividends) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q048",
+   "split": "lexical",
+   "doc_id": "12945",
+   "question": "Beyond how many days overdue may an NBFC not defer recognition of a significant increase in credit risk?",
+   "answer": "60 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Financial Statements: Presentation and Disclosures) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q049",
+   "split": "lexical",
+   "doc_id": "12947",
+   "question": "Which part of the resolution of stressed assets directions applies to a non-deposit taking NBFC with asset size below five hundred crore rupees?",
+   "answer": "Part B",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Resolution of Stressed Assets) Directions, 2025 (updated as on October 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "q050",
+   "split": "lexical",
+   "doc_id": "12948",
+   "question": "After how long does interest remaining overdue make an asset a non-performing asset?",
+   "answer": "more than 180 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q051",
+   "split": "lexical",
+   "doc_id": "12948",
+   "question": "At what rate is the depreciated value of an asset computed per annum on a straight-line method?",
+   "answer": "20 percent per annum",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q052",
+   "split": "lexical",
+   "doc_id": "12949",
+   "question": "Below what asset size are NBFCs exempt from the liquidity risk management chapter?",
+   "answer": "\u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Asset Liability Management) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q053",
+   "split": "lexical",
+   "doc_id": "12950",
+   "question": "At what value are shares of an investee company valued where its balance sheet is unavailable for two years?",
+   "answer": "\u20b91",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Classification, Valuation and Operation of Investment Portfolio) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q054",
+   "split": "lexical",
+   "doc_id": "12951",
+   "question": "What is the minimum retention requirement for residential mortgage backed securities, irrespective of original maturity?",
+   "answer": "5 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Securitisation Transactions) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q055",
+   "split": "lexical",
+   "doc_id": "13155",
+   "question": "How many days after issuance can a credit card remain unactivated before the issuer must seek OTP based consent?",
+   "answer": "30 days",
+   "doc_title": "Reserve Bank of India (Commercial Banks \u2013 Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "q056",
+   "split": "lexical",
+   "doc_id": "13160",
+   "question": "What is the maximum variation between sources and uses of funds in the fortnightly return before a bank must explain it?",
+   "answer": "20 percent",
+   "doc_title": "Reserve Bank of India (Commercial Banks \u2013 Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q057",
+   "split": "lexical",
+   "doc_id": "13614",
+   "question": "How many days' time must an urban co-operative bank give a person to respond to a show cause notice before declaring them a fraud?",
+   "answer": "not less than 21 days",
+   "doc_title": "Reserve Bank of India (Urban Co-operative Banks \u2013 Fraud Risk Management) Directions, 2026",
+   "verified": true
+  },
+  {
+   "id": "q058",
+   "split": "lexical",
+   "doc_id": "13614",
+   "question": "Within how many days of classifying an incident as fraud must an urban co-operative bank furnish the fraud monitoring return?",
+   "answer": "not later than 14 days",
+   "doc_title": "Reserve Bank of India (Urban Co-operative Banks \u2013 Fraud Risk Management) Directions, 2026",
+   "verified": true
+  },
+  {
+   "id": "q059",
+   "split": "lexical",
+   "doc_id": "13125",
+   "question": "Above what end-of-day savings bank balance may a bank offer differential interest rates?",
+   "answer": "\u20b91 lakh",
+   "doc_title": "Reserve Bank of India (Small Finance Banks \u2013 Interest Rate on Deposits) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "q060",
+   "split": "lexical",
+   "doc_id": "13121",
+   "question": "What is the holding threshold in paid-up share capital for a person to be a major shareholder of a small finance bank?",
+   "answer": "10 per cent or more",
+   "doc_title": "Reserve Bank of India (Small Finance Banks \u2013 Credit Risk Management) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p001",
+   "split": "paraphrase",
+   "doc_id": "10476",
+   "question": "What is the capital floor for a firm that wants to deal in government securities as its main business?",
+   "answer": "Rs.150 crore",
+   "doc_title": "Master Direction \u2013 Operational Guidelines for Primary Dealers",
+   "verified": true
+  },
+  {
+   "id": "p002",
+   "split": "paraphrase",
+   "doc_id": "10476",
+   "question": "What portion of a dealer applicant's overall business must already come from trading government securities?",
+   "answer": "15 per cent of its total turnover",
+   "doc_title": "Master Direction \u2013 Operational Guidelines for Primary Dealers",
+   "verified": true
+  },
+  {
+   "id": "p003",
+   "split": "paraphrase",
+   "doc_id": "10485",
+   "question": "For how long must banks keep the paperwork they collect from customers on foreign exchange deals?",
+   "answer": "not less than two years",
+   "doc_title": "Master Direction - Risk Management and Inter-Bank Dealings",
+   "verified": true
+  },
+  {
+   "id": "p004",
+   "split": "paraphrase",
+   "doc_id": "11037",
+   "question": "When a farmer's crop damage falls between a third and a half, how long at most may the loan repayment be stretched, including the initial pause?",
+   "answer": "up to 2 years",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Relief Measures by banks in areas affected by Natural Calamities) Directions 2017",
+   "verified": true
+  },
+  {
+   "id": "p005",
+   "split": "paraphrase",
+   "doc_id": "11037",
+   "question": "If a farmer loses half the crop or more, what is the longest extension of the repayment schedule allowed?",
+   "answer": "5 years",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Relief Measures by banks in areas affected by Natural Calamities) Directions 2017",
+   "verified": true
+  },
+  {
+   "id": "p006",
+   "split": "paraphrase",
+   "doc_id": "11060",
+   "question": "At what investment in plant and machinery does a firm stop being small and become medium?",
+   "answer": "\u20b9125 crore",
+   "doc_title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector",
+   "verified": true
+  },
+  {
+   "id": "p007",
+   "split": "paraphrase",
+   "doc_id": "11060",
+   "question": "Up to what ticket size must lenders avoid asking small manufacturing units for security?",
+   "answer": "\u20b920 lakh",
+   "doc_title": "Master Direction - Lending to Micro, Small & Medium Enterprises (MSME) Sector",
+   "verified": true
+  },
+  {
+   "id": "p008",
+   "split": "paraphrase",
+   "doc_id": "11959",
+   "question": "How much of a bank's priority sector credit can come from medium industry, social infrastructure and green energy?",
+   "answer": "15 per cent of ANBC",
+   "doc_title": "Master Directions \u2013 Priority Sector Lending (PSL) \u2013 Targets and Classification dated September 04, 2020",
+   "verified": true
+  },
+  {
+   "id": "p009",
+   "split": "paraphrase",
+   "doc_id": "11959",
+   "question": "How much of a bank's lending must go to small and marginal farmers?",
+   "answer": "10 percent",
+   "doc_title": "Master Directions \u2013 Priority Sector Lending (PSL) \u2013 Targets and Classification dated September 04, 2020",
+   "verified": true
+  },
+  {
+   "id": "p010",
+   "split": "paraphrase",
+   "doc_id": "12061",
+   "question": "What is the longest period for which unsecured interbank funds can be lent and still count as term money?",
+   "answer": "exceeding 14 days and up to one year",
+   "doc_title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "p011",
+   "split": "paraphrase",
+   "doc_id": "12061",
+   "question": "On a single day, how much can a small finance bank borrow or lend in the overnight and short-notice interbank market, relative to its capital?",
+   "answer": "125% of capital funds on any given day",
+   "doc_title": "Master Direction - Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "p012",
+   "split": "paraphrase",
+   "doc_id": "12156",
+   "question": "How much capital must a non-bank company show when it applies for a licence to run a payment system?",
+   "answer": "Rs.5 crore",
+   "doc_title": "Master Directions on Prepaid Payment Instruments (PPIs",
+   "verified": true
+  },
+  {
+   "id": "p013",
+   "split": "paraphrase",
+   "doc_id": "12156",
+   "question": "By what point after getting that licence must the company reach fifteen crore in capital?",
+   "answer": "end of the third financial year",
+   "doc_title": "Master Directions on Prepaid Payment Instruments (PPIs",
+   "verified": true
+  },
+  {
+   "id": "p014",
+   "split": "paraphrase",
+   "doc_id": "12163",
+   "question": "Which short-dated currency hedging contracts are exempt from the mandatory product due diligence requirement?",
+   "answer": "13 months",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Market-makers in OTC Derivatives) Directions, 2021",
+   "verified": true
+  },
+  {
+   "id": "p015",
+   "split": "paraphrase",
+   "doc_id": "12581",
+   "question": "How much warning must the administrator of a financial benchmark give before changing how it is calculated?",
+   "answer": "at least 15 days",
+   "doc_title": "Reserve Bank of India (Financial Benchmark Administrators) Directions, 2023",
+   "verified": true
+  },
+  {
+   "id": "p016",
+   "split": "paraphrase",
+   "doc_id": "12586",
+   "question": "When the internal ombudsman is away, how long can the deputy cover the role?",
+   "answer": "15 working days",
+   "doc_title": "Master Direction - Reserve Bank of India (Internal Ombudsman for Regulated Entities) Directions, 2023",
+   "verified": true
+  },
+  {
+   "id": "p017",
+   "split": "paraphrase",
+   "doc_id": "12592",
+   "question": "How much of a commercial paper or bond issue can retail individuals subscribe to?",
+   "answer": "25 per cent of the total amount issued",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "p018",
+   "split": "paraphrase",
+   "doc_id": "12592",
+   "question": "What is the lowest credit rating at which a company may issue commercial paper or bonds?",
+   "answer": "A3",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Commercial Paper and Non-Convertible Debentures of original or initial maturity upto one year) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "p019",
+   "split": "paraphrase",
+   "doc_id": "12682",
+   "question": "What is the largest combined margin transfer threshold two counterparties may agree?",
+   "answer": "\u20b94.5 crore",
+   "doc_title": "Master Direction \u2013 Reserve Bank of India (Margining for Non-Centrally Cleared OTC Derivatives) Directions, 2024",
+   "verified": true
+  },
+  {
+   "id": "p020",
+   "split": "paraphrase",
+   "doc_id": "12799",
+   "question": "Within the farm lending target, what share is set aside for farmers who are not companies?",
+   "answer": "14 percent",
+   "doc_title": "Master Directions - Reserve Bank of India (Priority Sector Lending \u2013 Targets and Classification) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p021",
+   "split": "paraphrase",
+   "doc_id": "12896",
+   "question": "How much notice must a firm give the central bank before it starts a new payments aggregation business?",
+   "answer": "at least 30 days",
+   "doc_title": "Master Direction on Regulation of Payment Aggregator (PA",
+   "verified": true
+  },
+  {
+   "id": "p022",
+   "split": "paraphrase",
+   "doc_id": "12896",
+   "question": "By the end of its third year, what capital must a payments aggregator reach?",
+   "answer": "\u20b925 crore",
+   "doc_title": "Master Direction on Regulation of Payment Aggregator (PA",
+   "verified": true
+  },
+  {
+   "id": "p023",
+   "split": "paraphrase",
+   "doc_id": "12926",
+   "question": "What is the most a credit bureau may charge a lender for joining it?",
+   "answer": "\u20b910,000",
+   "doc_title": "Reserve Bank of India (Credit Information Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p024",
+   "split": "paraphrase",
+   "doc_id": "12927",
+   "question": "At what size does a cash transaction by a walk-in customer at a bad-loan buyer trigger checks?",
+   "answer": "\u20b950,000",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p025",
+   "split": "paraphrase",
+   "doc_id": "12927",
+   "question": "How recent must a scanned identity document be for offline verification?",
+   "answer": "three working days",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p026",
+   "split": "paraphrase",
+   "doc_id": "12929",
+   "question": "Above what loan size does borrowing by members of a self-help group get reported to credit bureaus?",
+   "answer": "\u20b91,00,000",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies \u2013 Credit Information Reporting) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p027",
+   "split": "paraphrase",
+   "doc_id": "12930",
+   "question": "How long does a bad-loan buyer get to draft a plan for recovering what it has bought?",
+   "answer": "six months",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p028",
+   "split": "paraphrase",
+   "doc_id": "12930",
+   "question": "How much capital must a company hold before it may start buying bad loans?",
+   "answer": "\u20b9300 crore",
+   "doc_title": "Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p029",
+   "split": "paraphrase",
+   "doc_id": "12931",
+   "question": "What is the smallest ticket an individual investor may take in a private bond placement by a bad-loan buyer?",
+   "answer": "\u20b920,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Miscellaneous) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p030",
+   "split": "paraphrase",
+   "doc_id": "12931",
+   "question": "How many investors may a firm sell such bonds to in one year when each ticket is under a crore?",
+   "answer": "200 subscribers",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Miscellaneous) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p031",
+   "split": "paraphrase",
+   "doc_id": "12932",
+   "question": "How much of a holding company's equity must the founding family own?",
+   "answer": "51 per cent",
+   "doc_title": "Reserve Bank of India (Non-Operative Financial Holding Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p032",
+   "split": "paraphrase",
+   "doc_id": "12932",
+   "question": "How many of a holding company's board members must be free of any link to the founders?",
+   "answer": "50 per cent",
+   "doc_title": "Reserve Bank of India (Non-Operative Financial Holding Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p033",
+   "split": "paraphrase",
+   "doc_id": "12933",
+   "question": "How much of a microfinance lender's balance sheet must be microfinance loans?",
+   "answer": "60 percent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Microfinance Institution) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p034",
+   "split": "paraphrase",
+   "doc_id": "12933",
+   "question": "What capital buffer must a microfinance lender keep against its risk weighted loans?",
+   "answer": "15 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Microfinance Institution) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p035",
+   "split": "paraphrase",
+   "doc_id": "12934",
+   "question": "How much capital does a peer to peer lending platform need to register?",
+   "answer": "rupees two crore",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Peer to Peer Lending Platform) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p036",
+   "split": "paraphrase",
+   "doc_id": "12934",
+   "question": "What is the most one person may lend across all peer to peer platforms put together?",
+   "answer": "\u20b950,00,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Peer to Peer Lending Platform) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p037",
+   "split": "paraphrase",
+   "doc_id": "12935",
+   "question": "How much capital must a company hold to start guaranteeing home loans?",
+   "answer": "\u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Mortgage Guarantee Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p038",
+   "split": "paraphrase",
+   "doc_id": "12935",
+   "question": "What core capital ratio must a mortgage guarantee company keep?",
+   "answer": "six per cent",
+   "doc_title": "Reserve Bank of India (Mortgage Guarantee Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p039",
+   "split": "paraphrase",
+   "doc_id": "12936",
+   "question": "How long does the central bank's provisional clearance stay valid?",
+   "answer": "twelve months",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies - Account Aggregator) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p040",
+   "split": "paraphrase",
+   "doc_id": "12936",
+   "question": "How often must an outside certified auditor review a firm's computer systems?",
+   "answer": "at least once in two years",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies - Account Aggregator) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p041",
+   "split": "paraphrase",
+   "doc_id": "12937",
+   "question": "How large must a group's assets be for its holding company to be treated as a core investment company?",
+   "answer": "not less than \u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Core Investment Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p042",
+   "split": "paraphrase",
+   "doc_id": "12938",
+   "question": "What is the smallest add-on a bank must apply when measuring the risk of a long dated interest rate contract?",
+   "answer": "1.0 per cent",
+   "doc_title": "Reserve Bank of India (Standalone Primary Dealers) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p043",
+   "split": "paraphrase",
+   "doc_id": "12939",
+   "question": "How much of a home financier's assets must be home loans to individuals?",
+   "answer": "50%",
+   "doc_title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p044",
+   "split": "paraphrase",
+   "doc_id": "12939",
+   "question": "What share of an undisbursed home loan counts as an exposure for a home financier?",
+   "answer": "50 per cent",
+   "doc_title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p045",
+   "split": "paraphrase",
+   "doc_id": "12942",
+   "question": "How quickly must a lender respond when a borrower asks to move the loan to another lender?",
+   "answer": "21 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Responsible Business Conduct) Directions, 2025 (Updated as on July 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "p046",
+   "split": "paraphrase",
+   "doc_id": "12943",
+   "question": "At what amount does a walk-in customer's transaction require extra checks?",
+   "answer": "\u20b950,000",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Know Your Customer) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p047",
+   "split": "paraphrase",
+   "doc_id": "12944",
+   "question": "What capital ratio must a standalone government securities dealer hold in every quarter before paying a dividend?",
+   "answer": "20 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Prudential Norms on Declaration of Dividends) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p048",
+   "split": "paraphrase",
+   "doc_id": "12945",
+   "question": "How long may a lender wait before it must book a rise in credit risk on an overdue loan?",
+   "answer": "60 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Financial Statements: Presentation and Disclosures) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p049",
+   "split": "paraphrase",
+   "doc_id": "12947",
+   "question": "Which set of rules applies to a smaller non-bank lender resolving bad loans?",
+   "answer": "Part B",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Resolution of Stressed Assets) Directions, 2025 (updated as on October 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "p050",
+   "split": "paraphrase",
+   "doc_id": "12948",
+   "question": "After how long does unpaid interest turn a loan bad?",
+   "answer": "more than 180 days",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p051",
+   "split": "paraphrase",
+   "doc_id": "12948",
+   "question": "At what yearly rate is a seized asset's value written down?",
+   "answer": "20 percent per annum",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p052",
+   "split": "paraphrase",
+   "doc_id": "12949",
+   "question": "How small must a lender be to escape the liquidity rules?",
+   "answer": "\u20b9100 crore",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Asset Liability Management) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p053",
+   "split": "paraphrase",
+   "doc_id": "12950",
+   "question": "What value is put on shares of a company whose accounts have not been available for two years?",
+   "answer": "\u20b91",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Classification, Valuation and Operation of Investment Portfolio) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p054",
+   "split": "paraphrase",
+   "doc_id": "12951",
+   "question": "What share of a securitised pool of home loans must the seller keep?",
+   "answer": "5 per cent",
+   "doc_title": "Reserve Bank of India (Non-Banking Financial Companies \u2013 Securitisation Transactions) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p055",
+   "split": "paraphrase",
+   "doc_id": "13155",
+   "question": "How long can a new credit card sit unused before the issuer must ask the customer to confirm they want it?",
+   "answer": "30 days",
+   "doc_title": "Reserve Bank of India (Commercial Banks \u2013 Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025 (Updated as on October 1, 2026",
+   "verified": true
+  },
+  {
+   "id": "p056",
+   "split": "paraphrase",
+   "doc_id": "13160",
+   "question": "By how much may the sources and uses of funds in a bank's fortnightly return differ before an explanation is required?",
+   "answer": "20 percent",
+   "doc_title": "Reserve Bank of India (Commercial Banks \u2013 Cash Reserve Ratio and Statutory Liquidity Ratio) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p057",
+   "split": "paraphrase",
+   "doc_id": "13614",
+   "question": "How much time must a co-operative bank give a person before branding them a fraud?",
+   "answer": "not less than 21 days",
+   "doc_title": "Reserve Bank of India (Urban Co-operative Banks \u2013 Fraud Risk Management) Directions, 2026",
+   "verified": true
+  },
+  {
+   "id": "p058",
+   "split": "paraphrase",
+   "doc_id": "13614",
+   "question": "How soon after spotting a fraud must a co-operative bank report it to the central bank?",
+   "answer": "not later than 14 days",
+   "doc_title": "Reserve Bank of India (Urban Co-operative Banks \u2013 Fraud Risk Management) Directions, 2026",
+   "verified": true
+  },
+  {
+   "id": "p059",
+   "split": "paraphrase",
+   "doc_id": "13125",
+   "question": "Above what balance may a bank pay different rates to different savings account holders?",
+   "answer": "\u20b91 lakh",
+   "doc_title": "Reserve Bank of India (Small Finance Banks \u2013 Interest Rate on Deposits) Directions, 2025",
+   "verified": true
+  },
+  {
+   "id": "p060",
+   "split": "paraphrase",
+   "doc_id": "13121",
+   "question": "At what stake in the share capital does a person count as a major shareholder of a small finance bank?",
+   "answer": "10 per cent or more",
+   "doc_title": "Reserve Bank of India (Small Finance Banks \u2013 Credit Risk Management) Directions, 2025",
+   "verified": true
+  }
+ ]
+}
