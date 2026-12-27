@@ -1,0 +1,1 @@
+{"name": "hybrid_rerank40", "type": "hybrid_rerank", "query_mode": "or", "expand": true, "depth": 40, "rerank_depth": 40, "topk": 10}

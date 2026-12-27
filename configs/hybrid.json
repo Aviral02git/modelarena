@@ -1,0 +1,1 @@
+{"name": "hybrid_rrf", "type": "hybrid", "query_mode": "or", "expand": true, "depth": 50, "topk": 10}

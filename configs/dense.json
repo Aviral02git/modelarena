@@ -1,0 +1,1 @@
+{"name": "dense_minilm", "type": "dense", "model": "sentence-transformers/all-MiniLM-L6-v2", "topk": 10}

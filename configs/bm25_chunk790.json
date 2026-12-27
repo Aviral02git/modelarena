@@ -1,0 +1,1 @@
+{"name": "bm25_chunk790", "type": "bm25", "query_mode": "or", "keep_stopwords": false, "expand": false, "topk": 10}

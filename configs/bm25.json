@@ -1,0 +1,1 @@
+{"name": "bm25", "type": "bm25", "query_mode": "or", "keep_stopwords": false, "expand": false, "topk": 10}
